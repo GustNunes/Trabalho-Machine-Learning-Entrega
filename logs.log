@@ -1,0 +1,2366 @@
+2025-09-09 22:25:56,647:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-09 22:25:56,648:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-09 22:25:56,648:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-09 22:25:56,649:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 18:56:40,655:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 18:56:40,655:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 18:56:40,655:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 18:56:40,655:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 19:04:09,043:INFO:PyCaret RegressionExperiment
+2025-09-10 19:04:09,051:INFO:Logging name: reg-default-name
+2025-09-10 19:04:09,051:INFO:ML Usecase: MLUsecase.REGRESSION
+2025-09-10 19:04:09,051:INFO:version 3.3.2
+2025-09-10 19:04:09,051:INFO:Initializing setup()
+2025-09-10 19:04:09,051:INFO:self.USI: 379d
+2025-09-10 19:04:09,051:INFO:self._variable_keys: {'seed', 'y_test', 'n_jobs_param', 'X_train', 'gpu_n_jobs_param', 'fold_generator', 'X', '_ml_usecase', 'idx', 'transform_target_param', 'y_train', 'fold_shuffle_param', 'fold_groups_param', 'memory', 'html_param', 'logging_param', '_available_plots', 'USI', 'pipeline', 'data', 'X_test', 'y', 'log_plots_param', 'target_param', 'exp_id', 'exp_name_log', 'gpu_param'}
+2025-09-10 19:04:09,051:INFO:Checking environment
+2025-09-10 19:04:09,053:INFO:python_version: 3.10.18
+2025-09-10 19:04:09,053:INFO:python_build: ('main', 'Jun  4 2025 14:42:04')
+2025-09-10 19:04:09,053:INFO:machine: AMD64
+2025-09-10 19:04:09,053:INFO:platform: Windows-10-10.0.26100-SP0
+2025-09-10 19:04:09,055:INFO:Memory: svmem(total=6386778112, available=981504000, percent=84.6, used=5405274112, free=981504000)
+2025-09-10 19:04:09,058:INFO:Physical Core: 4
+2025-09-10 19:04:09,060:INFO:Logical Core: 8
+2025-09-10 19:04:09,060:INFO:Checking libraries
+2025-09-10 19:04:09,060:INFO:System:
+2025-09-10 19:04:09,060:INFO:    python: 3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:42:04) [MSC v.1943 64 bit (AMD64)]
+2025-09-10 19:04:09,060:INFO:executable: c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\python.exe
+2025-09-10 19:04:09,060:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-09-10 19:04:09,060:INFO:PyCaret required dependencies:
+2025-09-10 19:04:09,692:INFO:                 pip: 24.0
+2025-09-10 19:04:09,692:INFO:          setuptools: 80.9.0
+2025-09-10 19:04:09,692:INFO:             pycaret: 3.3.2
+2025-09-10 19:04:09,692:INFO:             IPython: 8.37.0
+2025-09-10 19:04:09,692:INFO:          ipywidgets: 8.1.7
+2025-09-10 19:04:09,692:INFO:                tqdm: 4.67.1
+2025-09-10 19:04:09,692:INFO:               numpy: 1.26.4
+2025-09-10 19:04:09,692:INFO:              pandas: 2.1.4
+2025-09-10 19:04:09,692:INFO:              jinja2: 3.1.6
+2025-09-10 19:04:09,692:INFO:               scipy: 1.11.4
+2025-09-10 19:04:09,692:INFO:              joblib: 1.3.2
+2025-09-10 19:04:09,692:INFO:             sklearn: 1.4.2
+2025-09-10 19:04:09,692:INFO:                pyod: 2.0.5
+2025-09-10 19:04:09,692:INFO:            imblearn: 0.14.0
+2025-09-10 19:04:09,692:INFO:   category_encoders: 2.7.0
+2025-09-10 19:04:09,692:INFO:            lightgbm: 4.3.0
+2025-09-10 19:04:09,692:INFO:               numba: 0.61.2
+2025-09-10 19:04:09,692:INFO:            requests: 2.32.5
+2025-09-10 19:04:09,692:INFO:          matplotlib: 3.7.5
+2025-09-10 19:04:09,692:INFO:          scikitplot: 0.3.7
+2025-09-10 19:04:09,698:INFO:         yellowbrick: 1.5
+2025-09-10 19:04:09,698:INFO:              plotly: 5.24.1
+2025-09-10 19:04:09,698:INFO:    plotly-resampler: Not installed
+2025-09-10 19:04:09,698:INFO:             kaleido: 1.0.0
+2025-09-10 19:04:09,698:INFO:           schemdraw: 0.15
+2025-09-10 19:04:09,698:INFO:         statsmodels: 0.14.5
+2025-09-10 19:04:09,698:INFO:              sktime: 0.26.0
+2025-09-10 19:04:09,698:INFO:               tbats: 1.1.3
+2025-09-10 19:04:09,698:INFO:            pmdarima: 2.0.4
+2025-09-10 19:04:09,698:INFO:              psutil: 7.0.0
+2025-09-10 19:04:09,698:INFO:          markupsafe: 3.0.2
+2025-09-10 19:04:09,698:INFO:             pickle5: Not installed
+2025-09-10 19:04:09,698:INFO:         cloudpickle: 3.1.1
+2025-09-10 19:04:09,698:INFO:         deprecation: 2.1.0
+2025-09-10 19:04:09,698:INFO:              xxhash: 3.5.0
+2025-09-10 19:04:09,698:INFO:           wurlitzer: Not installed
+2025-09-10 19:04:09,698:INFO:PyCaret optional dependencies:
+2025-09-10 19:04:24,477:INFO:                shap: 0.44.1
+2025-09-10 19:04:24,477:INFO:           interpret: 0.7.2
+2025-09-10 19:04:24,477:INFO:                umap: 0.5.7
+2025-09-10 19:04:24,477:INFO:     ydata_profiling: 4.8.3
+2025-09-10 19:04:24,477:INFO:  explainerdashboard: 0.5.1
+2025-09-10 19:04:24,477:INFO:             autoviz: Not installed
+2025-09-10 19:04:24,477:INFO:           fairlearn: 0.7.0
+2025-09-10 19:04:24,477:INFO:          deepchecks: Not installed
+2025-09-10 19:04:24,477:INFO:             xgboost: 2.0.3
+2025-09-10 19:04:24,477:INFO:            catboost: 1.2.5
+2025-09-10 19:04:24,477:INFO:              kmodes: Not installed
+2025-09-10 19:04:24,477:INFO:             mlxtend: Not installed
+2025-09-10 19:04:24,477:INFO:       statsforecast: Not installed
+2025-09-10 19:04:24,477:INFO:        tune_sklearn: Not installed
+2025-09-10 19:04:24,477:INFO:                 ray: Not installed
+2025-09-10 19:04:24,477:INFO:            hyperopt: Not installed
+2025-09-10 19:04:24,477:INFO:              optuna: Not installed
+2025-09-10 19:04:24,477:INFO:               skopt: Not installed
+2025-09-10 19:04:24,477:INFO:              mlflow: Not installed
+2025-09-10 19:04:24,477:INFO:              gradio: Not installed
+2025-09-10 19:04:24,477:INFO:             fastapi: Not installed
+2025-09-10 19:04:24,477:INFO:             uvicorn: Not installed
+2025-09-10 19:04:24,477:INFO:              m2cgen: Not installed
+2025-09-10 19:04:24,477:INFO:           evidently: Not installed
+2025-09-10 19:04:24,482:INFO:               fugue: Not installed
+2025-09-10 19:04:24,482:INFO:           streamlit: 1.49.1
+2025-09-10 19:04:24,482:INFO:             prophet: Not installed
+2025-09-10 19:04:24,482:INFO:None
+2025-09-10 19:04:24,482:INFO:Set up data.
+2025-09-10 19:09:11,558:INFO:PyCaret RegressionExperiment
+2025-09-10 19:09:11,561:INFO:Logging name: reg-default-name
+2025-09-10 19:09:11,563:INFO:ML Usecase: MLUsecase.REGRESSION
+2025-09-10 19:09:11,563:INFO:version 3.3.2
+2025-09-10 19:09:11,563:INFO:Initializing setup()
+2025-09-10 19:09:11,563:INFO:self.USI: 5116
+2025-09-10 19:09:11,563:INFO:self._variable_keys: {'seed', 'y_test', 'n_jobs_param', 'X_train', 'gpu_n_jobs_param', 'fold_generator', 'X', '_ml_usecase', 'idx', 'transform_target_param', 'y_train', 'fold_shuffle_param', 'fold_groups_param', 'memory', 'html_param', 'logging_param', '_available_plots', 'USI', 'pipeline', 'data', 'X_test', 'y', 'log_plots_param', 'target_param', 'exp_id', 'exp_name_log', 'gpu_param'}
+2025-09-10 19:09:11,563:INFO:Checking environment
+2025-09-10 19:09:11,563:INFO:python_version: 3.10.18
+2025-09-10 19:09:11,565:INFO:python_build: ('main', 'Jun  4 2025 14:42:04')
+2025-09-10 19:09:11,565:INFO:machine: AMD64
+2025-09-10 19:09:11,565:INFO:platform: Windows-10-10.0.26100-SP0
+2025-09-10 19:09:11,567:INFO:Memory: svmem(total=6386778112, available=1205837824, percent=81.1, used=5180940288, free=1205837824)
+2025-09-10 19:09:11,567:INFO:Physical Core: 4
+2025-09-10 19:09:11,571:INFO:Logical Core: 8
+2025-09-10 19:09:11,571:INFO:Checking libraries
+2025-09-10 19:09:11,571:INFO:System:
+2025-09-10 19:09:11,571:INFO:    python: 3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:42:04) [MSC v.1943 64 bit (AMD64)]
+2025-09-10 19:09:11,571:INFO:executable: c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\python.exe
+2025-09-10 19:09:11,571:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-09-10 19:09:11,575:INFO:PyCaret required dependencies:
+2025-09-10 19:09:11,575:INFO:                 pip: 24.0
+2025-09-10 19:09:11,575:INFO:          setuptools: 80.9.0
+2025-09-10 19:09:11,575:INFO:             pycaret: 3.3.2
+2025-09-10 19:09:11,575:INFO:             IPython: 8.37.0
+2025-09-10 19:09:11,577:INFO:          ipywidgets: 8.1.7
+2025-09-10 19:09:11,577:INFO:                tqdm: 4.67.1
+2025-09-10 19:09:11,577:INFO:               numpy: 1.26.4
+2025-09-10 19:09:11,577:INFO:              pandas: 2.1.4
+2025-09-10 19:09:11,577:INFO:              jinja2: 3.1.6
+2025-09-10 19:09:11,577:INFO:               scipy: 1.11.4
+2025-09-10 19:09:11,577:INFO:              joblib: 1.3.2
+2025-09-10 19:09:11,577:INFO:             sklearn: 1.4.2
+2025-09-10 19:09:11,579:INFO:                pyod: 2.0.5
+2025-09-10 19:09:11,579:INFO:            imblearn: 0.14.0
+2025-09-10 19:09:11,579:INFO:   category_encoders: 2.7.0
+2025-09-10 19:09:11,579:INFO:            lightgbm: 4.3.0
+2025-09-10 19:09:11,579:INFO:               numba: 0.61.2
+2025-09-10 19:09:11,579:INFO:            requests: 2.32.5
+2025-09-10 19:09:11,579:INFO:          matplotlib: 3.7.5
+2025-09-10 19:09:11,580:INFO:          scikitplot: 0.3.7
+2025-09-10 19:09:11,580:INFO:         yellowbrick: 1.5
+2025-09-10 19:09:11,580:INFO:              plotly: 5.24.1
+2025-09-10 19:09:11,581:INFO:    plotly-resampler: Not installed
+2025-09-10 19:09:11,582:INFO:             kaleido: 1.0.0
+2025-09-10 19:09:11,582:INFO:           schemdraw: 0.15
+2025-09-10 19:09:11,582:INFO:         statsmodels: 0.14.5
+2025-09-10 19:09:11,582:INFO:              sktime: 0.26.0
+2025-09-10 19:09:11,582:INFO:               tbats: 1.1.3
+2025-09-10 19:09:11,582:INFO:            pmdarima: 2.0.4
+2025-09-10 19:09:11,582:INFO:              psutil: 7.0.0
+2025-09-10 19:09:11,582:INFO:          markupsafe: 3.0.2
+2025-09-10 19:09:11,584:INFO:             pickle5: Not installed
+2025-09-10 19:09:11,584:INFO:         cloudpickle: 3.1.1
+2025-09-10 19:09:11,584:INFO:         deprecation: 2.1.0
+2025-09-10 19:09:11,584:INFO:              xxhash: 3.5.0
+2025-09-10 19:09:11,584:INFO:           wurlitzer: Not installed
+2025-09-10 19:09:11,584:INFO:PyCaret optional dependencies:
+2025-09-10 19:09:11,585:INFO:                shap: 0.44.1
+2025-09-10 19:09:11,585:INFO:           interpret: 0.7.2
+2025-09-10 19:09:11,585:INFO:                umap: 0.5.7
+2025-09-10 19:09:11,585:INFO:     ydata_profiling: 4.8.3
+2025-09-10 19:09:11,585:INFO:  explainerdashboard: 0.5.1
+2025-09-10 19:09:11,585:INFO:             autoviz: Not installed
+2025-09-10 19:09:11,585:INFO:           fairlearn: 0.7.0
+2025-09-10 19:09:11,585:INFO:          deepchecks: Not installed
+2025-09-10 19:09:11,585:INFO:             xgboost: 2.0.3
+2025-09-10 19:09:11,585:INFO:            catboost: 1.2.5
+2025-09-10 19:09:11,585:INFO:              kmodes: Not installed
+2025-09-10 19:09:11,587:INFO:             mlxtend: Not installed
+2025-09-10 19:09:11,587:INFO:       statsforecast: Not installed
+2025-09-10 19:09:11,587:INFO:        tune_sklearn: Not installed
+2025-09-10 19:09:11,587:INFO:                 ray: Not installed
+2025-09-10 19:09:11,587:INFO:            hyperopt: Not installed
+2025-09-10 19:09:11,588:INFO:              optuna: Not installed
+2025-09-10 19:09:11,588:INFO:               skopt: Not installed
+2025-09-10 19:09:11,590:INFO:              mlflow: Not installed
+2025-09-10 19:09:11,590:INFO:              gradio: Not installed
+2025-09-10 19:09:11,590:INFO:             fastapi: Not installed
+2025-09-10 19:09:11,592:INFO:             uvicorn: Not installed
+2025-09-10 19:09:11,592:INFO:              m2cgen: Not installed
+2025-09-10 19:09:11,592:INFO:           evidently: Not installed
+2025-09-10 19:09:11,592:INFO:               fugue: Not installed
+2025-09-10 19:09:11,592:INFO:           streamlit: 1.49.1
+2025-09-10 19:09:11,594:INFO:             prophet: Not installed
+2025-09-10 19:09:11,594:INFO:None
+2025-09-10 19:09:11,594:INFO:Set up data.
+2025-09-10 19:10:37,880:INFO:PyCaret RegressionExperiment
+2025-09-10 19:10:37,880:INFO:Logging name: reg-default-name
+2025-09-10 19:10:37,882:INFO:ML Usecase: MLUsecase.REGRESSION
+2025-09-10 19:10:37,882:INFO:version 3.3.2
+2025-09-10 19:10:37,883:INFO:Initializing setup()
+2025-09-10 19:10:37,883:INFO:self.USI: ae93
+2025-09-10 19:10:37,883:INFO:self._variable_keys: {'seed', 'y_test', 'n_jobs_param', 'X_train', 'gpu_n_jobs_param', 'fold_generator', 'X', '_ml_usecase', 'idx', 'transform_target_param', 'y_train', 'fold_shuffle_param', 'fold_groups_param', 'memory', 'html_param', 'logging_param', '_available_plots', 'USI', 'pipeline', 'data', 'X_test', 'y', 'log_plots_param', 'target_param', 'exp_id', 'exp_name_log', 'gpu_param'}
+2025-09-10 19:10:37,883:INFO:Checking environment
+2025-09-10 19:10:37,884:INFO:python_version: 3.10.18
+2025-09-10 19:10:37,884:INFO:python_build: ('main', 'Jun  4 2025 14:42:04')
+2025-09-10 19:10:37,884:INFO:machine: AMD64
+2025-09-10 19:10:37,885:INFO:platform: Windows-10-10.0.26100-SP0
+2025-09-10 19:10:37,886:INFO:Memory: svmem(total=6386778112, available=1026043904, percent=83.9, used=5360734208, free=1026043904)
+2025-09-10 19:10:37,886:INFO:Physical Core: 4
+2025-09-10 19:10:37,886:INFO:Logical Core: 8
+2025-09-10 19:10:37,886:INFO:Checking libraries
+2025-09-10 19:10:37,886:INFO:System:
+2025-09-10 19:10:37,886:INFO:    python: 3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:42:04) [MSC v.1943 64 bit (AMD64)]
+2025-09-10 19:10:37,886:INFO:executable: c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\python.exe
+2025-09-10 19:10:37,886:INFO:   machine: Windows-10-10.0.26100-SP0
+2025-09-10 19:10:37,886:INFO:PyCaret required dependencies:
+2025-09-10 19:10:37,886:INFO:                 pip: 24.0
+2025-09-10 19:10:37,888:INFO:          setuptools: 80.9.0
+2025-09-10 19:10:37,888:INFO:             pycaret: 3.3.2
+2025-09-10 19:10:37,888:INFO:             IPython: 8.37.0
+2025-09-10 19:10:37,888:INFO:          ipywidgets: 8.1.7
+2025-09-10 19:10:37,888:INFO:                tqdm: 4.67.1
+2025-09-10 19:10:37,888:INFO:               numpy: 1.26.4
+2025-09-10 19:10:37,888:INFO:              pandas: 2.1.4
+2025-09-10 19:10:37,888:INFO:              jinja2: 3.1.6
+2025-09-10 19:10:37,888:INFO:               scipy: 1.11.4
+2025-09-10 19:10:37,888:INFO:              joblib: 1.3.2
+2025-09-10 19:10:37,888:INFO:             sklearn: 1.4.2
+2025-09-10 19:10:37,888:INFO:                pyod: 2.0.5
+2025-09-10 19:10:37,890:INFO:            imblearn: 0.14.0
+2025-09-10 19:10:37,890:INFO:   category_encoders: 2.7.0
+2025-09-10 19:10:37,890:INFO:            lightgbm: 4.3.0
+2025-09-10 19:10:37,890:INFO:               numba: 0.61.2
+2025-09-10 19:10:37,890:INFO:            requests: 2.32.5
+2025-09-10 19:10:37,890:INFO:          matplotlib: 3.7.5
+2025-09-10 19:10:37,890:INFO:          scikitplot: 0.3.7
+2025-09-10 19:10:37,890:INFO:         yellowbrick: 1.5
+2025-09-10 19:10:37,890:INFO:              plotly: 5.24.1
+2025-09-10 19:10:37,890:INFO:    plotly-resampler: Not installed
+2025-09-10 19:10:37,890:INFO:             kaleido: 1.0.0
+2025-09-10 19:10:37,890:INFO:           schemdraw: 0.15
+2025-09-10 19:10:37,890:INFO:         statsmodels: 0.14.5
+2025-09-10 19:10:37,890:INFO:              sktime: 0.26.0
+2025-09-10 19:10:37,890:INFO:               tbats: 1.1.3
+2025-09-10 19:10:37,892:INFO:            pmdarima: 2.0.4
+2025-09-10 19:10:37,892:INFO:              psutil: 7.0.0
+2025-09-10 19:10:37,892:INFO:          markupsafe: 3.0.2
+2025-09-10 19:10:37,892:INFO:             pickle5: Not installed
+2025-09-10 19:10:37,892:INFO:         cloudpickle: 3.1.1
+2025-09-10 19:10:37,892:INFO:         deprecation: 2.1.0
+2025-09-10 19:10:37,892:INFO:              xxhash: 3.5.0
+2025-09-10 19:10:37,892:INFO:           wurlitzer: Not installed
+2025-09-10 19:10:37,892:INFO:PyCaret optional dependencies:
+2025-09-10 19:10:37,892:INFO:                shap: 0.44.1
+2025-09-10 19:10:37,892:INFO:           interpret: 0.7.2
+2025-09-10 19:10:37,894:INFO:                umap: 0.5.7
+2025-09-10 19:10:37,894:INFO:     ydata_profiling: 4.8.3
+2025-09-10 19:10:37,894:INFO:  explainerdashboard: 0.5.1
+2025-09-10 19:10:37,894:INFO:             autoviz: Not installed
+2025-09-10 19:10:37,894:INFO:           fairlearn: 0.7.0
+2025-09-10 19:10:37,894:INFO:          deepchecks: Not installed
+2025-09-10 19:10:37,894:INFO:             xgboost: 2.0.3
+2025-09-10 19:10:37,896:INFO:            catboost: 1.2.5
+2025-09-10 19:10:37,896:INFO:              kmodes: Not installed
+2025-09-10 19:10:37,896:INFO:             mlxtend: Not installed
+2025-09-10 19:10:37,896:INFO:       statsforecast: Not installed
+2025-09-10 19:10:37,896:INFO:        tune_sklearn: Not installed
+2025-09-10 19:10:37,896:INFO:                 ray: Not installed
+2025-09-10 19:10:37,896:INFO:            hyperopt: Not installed
+2025-09-10 19:10:37,896:INFO:              optuna: Not installed
+2025-09-10 19:10:37,896:INFO:               skopt: Not installed
+2025-09-10 19:10:37,896:INFO:              mlflow: Not installed
+2025-09-10 19:10:37,896:INFO:              gradio: Not installed
+2025-09-10 19:10:37,896:INFO:             fastapi: Not installed
+2025-09-10 19:10:37,896:INFO:             uvicorn: Not installed
+2025-09-10 19:10:37,896:INFO:              m2cgen: Not installed
+2025-09-10 19:10:37,896:INFO:           evidently: Not installed
+2025-09-10 19:10:37,896:INFO:               fugue: Not installed
+2025-09-10 19:10:37,896:INFO:           streamlit: 1.49.1
+2025-09-10 19:10:37,898:INFO:             prophet: Not installed
+2025-09-10 19:10:37,898:INFO:None
+2025-09-10 19:10:37,898:INFO:Set up data.
+2025-09-10 19:10:37,977:INFO:Set up folding strategy.
+2025-09-10 19:10:37,977:INFO:Set up train/test split.
+2025-09-10 19:10:38,013:INFO:Set up index.
+2025-09-10 19:10:38,021:INFO:Assigning column types.
+2025-09-10 19:10:38,057:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2025-09-10 19:10:38,062:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2025-09-10 19:10:38,086:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2025-09-10 19:10:38,105:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:38,359:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:38,481:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:38,486:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:38,501:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:43,192:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,205:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,230:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,418:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,526:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,532:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:43,532:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:43,532:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2025-09-10 19:10:43,548:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,557:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,715:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,824:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,824:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:43,833:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:43,859:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2025-09-10 19:10:43,870:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,034:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,157:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,157:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:44,166:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:44,166:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2025-09-10 19:10:44,191:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,338:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,446:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,447:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:44,453:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:44,475:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,641:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,748:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:44,755:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:44,758:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:44,758:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2025-09-10 19:10:44,933:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,040:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,040:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:45,048:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:45,223:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,332:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,334:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:45,339:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:45,339:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2025-09-10 19:10:45,519:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,634:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:45,634:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:45,825:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2025-09-10 19:10:45,933:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:45,942:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:45,942:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2025-09-10 19:10:46,214:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:46,227:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:46,517:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:46,526:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:46,574:INFO:Preparing preprocessing pipeline...
+2025-09-10 19:10:46,574:INFO:Set up target transformation.
+2025-09-10 19:10:46,574:INFO:Set up simple imputation.
+2025-09-10 19:10:46,574:INFO:Set up column transformation.
+2025-09-10 19:10:46,574:INFO:Set up feature normalization.
+2025-09-10 19:10:47,010:INFO:Finished creating preprocessing pipeline.
+2025-09-10 19:10:47,043:INFO:Pipeline: Pipeline(memory=FastMemory(location=C:\Users\guzag\AppData\Local\Temp\joblib),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep'...
+                                             'px_height', 'px_width', 'ram',
+                                             'sc_h', 'sc_w', 'talk_time',
+                                             'three_g', 'touch_screen',
+                                             'wifi'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))])
+2025-09-10 19:10:47,051:INFO:Creating final display dataframe.
+2025-09-10 19:10:47,499:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target       price_range
+2                   Target type        Regression
+3           Original data shape        (2000, 21)
+4        Transformed data shape        (2000, 21)
+5   Transformed train set shape        (1400, 21)
+6    Transformed test set shape         (600, 21)
+7              Numeric features                20
+8                    Preprocess              True
+9               Imputation type            simple
+10           Numeric imputation              mean
+11       Categorical imputation              mode
+12               Transformation              True
+13        Transformation method       yeo-johnson
+14                    Normalize              True
+15             Normalize method            zscore
+16             Transform target              True
+17      Transform target method       yeo-johnson
+18               Fold Generator             KFold
+19                  Fold Number                10
+20                     CPU Jobs                -1
+21                      Use GPU             False
+22               Log Experiment             False
+23              Experiment Name  reg-default-name
+24                          USI              ae93
+2025-09-10 19:10:47,899:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:47,906:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:48,171:INFO:Soft dependency imported: xgboost: 2.0.3
+2025-09-10 19:10:48,180:INFO:Soft dependency imported: catboost: 1.2.5
+2025-09-10 19:10:48,180:INFO:setup() successfully completed in 10.31s...............
+2025-09-10 19:10:48,180:INFO:Initializing compare_models()
+2025-09-10 19:10:48,180:INFO:compare_models(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, include=None, fold=None, round=4, cross_validation=True, sort=R2, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'R2', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.regression.oop.RegressionExperiment'>}, exclude=None)
+2025-09-10 19:10:48,180:INFO:Checking exceptions
+2025-09-10 19:10:48,185:INFO:Preparing display monitor
+2025-09-10 19:10:48,334:INFO:Initializing Linear Regression
+2025-09-10 19:10:48,334:INFO:Total runtime is 0.0 minutes
+2025-09-10 19:10:48,355:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:10:48,355:INFO:Initializing create_model()
+2025-09-10 19:10:48,358:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=lr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:10:48,359:INFO:Checking exceptions
+2025-09-10 19:10:48,359:INFO:Importing libraries
+2025-09-10 19:10:48,359:INFO:Copying training dataset
+2025-09-10 19:10:48,394:INFO:Defining folds
+2025-09-10 19:10:48,394:INFO:Declaring metric variables
+2025-09-10 19:10:48,452:INFO:Importing untrained model
+2025-09-10 19:10:48,490:INFO:Linear Regression Imported successfully
+2025-09-10 19:10:48,539:INFO:Starting cross validation
+2025-09-10 19:10:48,572:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:36,611:INFO:Calculating mean and std
+2025-09-10 19:11:36,615:INFO:Creating metrics dataframe
+2025-09-10 19:11:36,623:INFO:Uploading results into container
+2025-09-10 19:11:36,624:INFO:Uploading model into container now
+2025-09-10 19:11:36,627:INFO:_master_model_container: 1
+2025-09-10 19:11:36,628:INFO:_display_container: 2
+2025-09-10 19:11:36,628:INFO:LinearRegression(n_jobs=-1)
+2025-09-10 19:11:36,628:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:37,253:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:37,253:INFO:Creating metrics dataframe
+2025-09-10 19:11:37,336:INFO:Initializing Lasso Regression
+2025-09-10 19:11:37,336:INFO:Total runtime is 0.816693902015686 minutes
+2025-09-10 19:11:37,346:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:37,350:INFO:Initializing create_model()
+2025-09-10 19:11:37,350:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=lasso, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:37,350:INFO:Checking exceptions
+2025-09-10 19:11:37,350:INFO:Importing libraries
+2025-09-10 19:11:37,352:INFO:Copying training dataset
+2025-09-10 19:11:37,376:INFO:Defining folds
+2025-09-10 19:11:37,376:INFO:Declaring metric variables
+2025-09-10 19:11:37,393:INFO:Importing untrained model
+2025-09-10 19:11:37,415:INFO:Lasso Regression Imported successfully
+2025-09-10 19:11:37,448:INFO:Starting cross validation
+2025-09-10 19:11:37,457:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:38,277:INFO:Calculating mean and std
+2025-09-10 19:11:38,279:INFO:Creating metrics dataframe
+2025-09-10 19:11:38,287:INFO:Uploading results into container
+2025-09-10 19:11:38,288:INFO:Uploading model into container now
+2025-09-10 19:11:38,288:INFO:_master_model_container: 2
+2025-09-10 19:11:38,288:INFO:_display_container: 2
+2025-09-10 19:11:38,288:INFO:Lasso(random_state=123)
+2025-09-10 19:11:38,294:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:38,670:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:38,670:INFO:Creating metrics dataframe
+2025-09-10 19:11:38,735:INFO:Initializing Ridge Regression
+2025-09-10 19:11:38,735:INFO:Total runtime is 0.8400163729985555 minutes
+2025-09-10 19:11:38,743:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:38,746:INFO:Initializing create_model()
+2025-09-10 19:11:38,746:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ridge, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:38,748:INFO:Checking exceptions
+2025-09-10 19:11:38,748:INFO:Importing libraries
+2025-09-10 19:11:38,748:INFO:Copying training dataset
+2025-09-10 19:11:38,776:INFO:Defining folds
+2025-09-10 19:11:38,776:INFO:Declaring metric variables
+2025-09-10 19:11:38,792:INFO:Importing untrained model
+2025-09-10 19:11:38,814:INFO:Ridge Regression Imported successfully
+2025-09-10 19:11:38,838:INFO:Starting cross validation
+2025-09-10 19:11:38,846:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:39,605:INFO:Calculating mean and std
+2025-09-10 19:11:39,609:INFO:Creating metrics dataframe
+2025-09-10 19:11:39,627:INFO:Uploading results into container
+2025-09-10 19:11:39,629:INFO:Uploading model into container now
+2025-09-10 19:11:39,629:INFO:_master_model_container: 3
+2025-09-10 19:11:39,629:INFO:_display_container: 2
+2025-09-10 19:11:39,629:INFO:Ridge(random_state=123)
+2025-09-10 19:11:39,631:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:39,867:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:39,867:INFO:Creating metrics dataframe
+2025-09-10 19:11:39,882:INFO:Initializing Elastic Net
+2025-09-10 19:11:39,888:INFO:Total runtime is 0.8592396775881449 minutes
+2025-09-10 19:11:39,889:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:39,897:INFO:Initializing create_model()
+2025-09-10 19:11:39,897:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=en, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:39,897:INFO:Checking exceptions
+2025-09-10 19:11:39,897:INFO:Importing libraries
+2025-09-10 19:11:39,898:INFO:Copying training dataset
+2025-09-10 19:11:39,905:INFO:Defining folds
+2025-09-10 19:11:39,913:INFO:Declaring metric variables
+2025-09-10 19:11:39,922:INFO:Importing untrained model
+2025-09-10 19:11:39,933:INFO:Elastic Net Imported successfully
+2025-09-10 19:11:39,959:INFO:Starting cross validation
+2025-09-10 19:11:39,964:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:40,618:INFO:Calculating mean and std
+2025-09-10 19:11:40,620:INFO:Creating metrics dataframe
+2025-09-10 19:11:40,626:INFO:Uploading results into container
+2025-09-10 19:11:40,626:INFO:Uploading model into container now
+2025-09-10 19:11:40,626:INFO:_master_model_container: 4
+2025-09-10 19:11:40,626:INFO:_display_container: 2
+2025-09-10 19:11:40,626:INFO:ElasticNet(random_state=123)
+2025-09-10 19:11:40,626:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:40,943:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:40,944:INFO:Creating metrics dataframe
+2025-09-10 19:11:40,967:INFO:Initializing Least Angle Regression
+2025-09-10 19:11:40,967:INFO:Total runtime is 0.8772160728772481 minutes
+2025-09-10 19:11:40,981:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:40,983:INFO:Initializing create_model()
+2025-09-10 19:11:40,983:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=lar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:40,983:INFO:Checking exceptions
+2025-09-10 19:11:40,983:INFO:Importing libraries
+2025-09-10 19:11:40,983:INFO:Copying training dataset
+2025-09-10 19:11:41,015:INFO:Defining folds
+2025-09-10 19:11:41,015:INFO:Declaring metric variables
+2025-09-10 19:11:41,035:INFO:Importing untrained model
+2025-09-10 19:11:41,056:INFO:Least Angle Regression Imported successfully
+2025-09-10 19:11:41,079:INFO:Starting cross validation
+2025-09-10 19:11:41,079:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:41,815:INFO:Calculating mean and std
+2025-09-10 19:11:41,818:INFO:Creating metrics dataframe
+2025-09-10 19:11:41,823:INFO:Uploading results into container
+2025-09-10 19:11:41,823:INFO:Uploading model into container now
+2025-09-10 19:11:41,823:INFO:_master_model_container: 5
+2025-09-10 19:11:41,823:INFO:_display_container: 2
+2025-09-10 19:11:41,827:INFO:Lars(random_state=123)
+2025-09-10 19:11:41,829:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:42,132:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:42,132:INFO:Creating metrics dataframe
+2025-09-10 19:11:42,157:INFO:Initializing Lasso Least Angle Regression
+2025-09-10 19:11:42,157:INFO:Total runtime is 0.8970492045084635 minutes
+2025-09-10 19:11:42,173:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:42,179:INFO:Initializing create_model()
+2025-09-10 19:11:42,179:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=llar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:42,179:INFO:Checking exceptions
+2025-09-10 19:11:42,180:INFO:Importing libraries
+2025-09-10 19:11:42,180:INFO:Copying training dataset
+2025-09-10 19:11:42,207:INFO:Defining folds
+2025-09-10 19:11:42,207:INFO:Declaring metric variables
+2025-09-10 19:11:42,225:INFO:Importing untrained model
+2025-09-10 19:11:42,239:INFO:Lasso Least Angle Regression Imported successfully
+2025-09-10 19:11:42,271:INFO:Starting cross validation
+2025-09-10 19:11:42,272:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:42,989:INFO:Calculating mean and std
+2025-09-10 19:11:42,993:INFO:Creating metrics dataframe
+2025-09-10 19:11:42,998:INFO:Uploading results into container
+2025-09-10 19:11:43,001:INFO:Uploading model into container now
+2025-09-10 19:11:43,001:INFO:_master_model_container: 6
+2025-09-10 19:11:43,001:INFO:_display_container: 2
+2025-09-10 19:11:43,001:INFO:LassoLars(random_state=123)
+2025-09-10 19:11:43,005:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:43,312:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:43,312:INFO:Creating metrics dataframe
+2025-09-10 19:11:43,336:INFO:Initializing Orthogonal Matching Pursuit
+2025-09-10 19:11:43,336:INFO:Total runtime is 0.9167027632395426 minutes
+2025-09-10 19:11:43,348:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:43,348:INFO:Initializing create_model()
+2025-09-10 19:11:43,348:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=omp, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:43,348:INFO:Checking exceptions
+2025-09-10 19:11:43,348:INFO:Importing libraries
+2025-09-10 19:11:43,348:INFO:Copying training dataset
+2025-09-10 19:11:43,372:INFO:Defining folds
+2025-09-10 19:11:43,372:INFO:Declaring metric variables
+2025-09-10 19:11:43,389:INFO:Importing untrained model
+2025-09-10 19:11:43,440:INFO:Orthogonal Matching Pursuit Imported successfully
+2025-09-10 19:11:43,507:INFO:Starting cross validation
+2025-09-10 19:11:43,513:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:44,205:INFO:Calculating mean and std
+2025-09-10 19:11:44,209:INFO:Creating metrics dataframe
+2025-09-10 19:11:44,214:INFO:Uploading results into container
+2025-09-10 19:11:44,214:INFO:Uploading model into container now
+2025-09-10 19:11:44,214:INFO:_master_model_container: 7
+2025-09-10 19:11:44,214:INFO:_display_container: 2
+2025-09-10 19:11:44,214:INFO:OrthogonalMatchingPursuit()
+2025-09-10 19:11:44,214:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:44,521:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:44,521:INFO:Creating metrics dataframe
+2025-09-10 19:11:44,555:INFO:Initializing Bayesian Ridge
+2025-09-10 19:11:44,555:INFO:Total runtime is 0.93701012134552 minutes
+2025-09-10 19:11:44,571:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:44,571:INFO:Initializing create_model()
+2025-09-10 19:11:44,571:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=br, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:44,571:INFO:Checking exceptions
+2025-09-10 19:11:44,571:INFO:Importing libraries
+2025-09-10 19:11:44,571:INFO:Copying training dataset
+2025-09-10 19:11:44,613:INFO:Defining folds
+2025-09-10 19:11:44,613:INFO:Declaring metric variables
+2025-09-10 19:11:44,636:INFO:Importing untrained model
+2025-09-10 19:11:44,655:INFO:Bayesian Ridge Imported successfully
+2025-09-10 19:11:44,684:INFO:Starting cross validation
+2025-09-10 19:11:44,684:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:45,367:INFO:Calculating mean and std
+2025-09-10 19:11:45,369:INFO:Creating metrics dataframe
+2025-09-10 19:11:45,374:INFO:Uploading results into container
+2025-09-10 19:11:45,374:INFO:Uploading model into container now
+2025-09-10 19:11:45,374:INFO:_master_model_container: 8
+2025-09-10 19:11:45,374:INFO:_display_container: 2
+2025-09-10 19:11:45,374:INFO:BayesianRidge()
+2025-09-10 19:11:45,374:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:45,682:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:45,682:INFO:Creating metrics dataframe
+2025-09-10 19:11:45,730:INFO:Initializing Passive Aggressive Regressor
+2025-09-10 19:11:45,730:INFO:Total runtime is 0.9565987507502237 minutes
+2025-09-10 19:11:45,744:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:45,744:INFO:Initializing create_model()
+2025-09-10 19:11:45,744:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=par, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:45,744:INFO:Checking exceptions
+2025-09-10 19:11:45,744:INFO:Importing libraries
+2025-09-10 19:11:45,744:INFO:Copying training dataset
+2025-09-10 19:11:45,776:INFO:Defining folds
+2025-09-10 19:11:45,778:INFO:Declaring metric variables
+2025-09-10 19:11:45,800:INFO:Importing untrained model
+2025-09-10 19:11:45,815:INFO:Passive Aggressive Regressor Imported successfully
+2025-09-10 19:11:45,851:INFO:Starting cross validation
+2025-09-10 19:11:45,859:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:46,781:INFO:Calculating mean and std
+2025-09-10 19:11:46,781:INFO:Creating metrics dataframe
+2025-09-10 19:11:46,791:INFO:Uploading results into container
+2025-09-10 19:11:46,791:INFO:Uploading model into container now
+2025-09-10 19:11:46,791:INFO:_master_model_container: 9
+2025-09-10 19:11:46,791:INFO:_display_container: 2
+2025-09-10 19:11:46,791:INFO:PassiveAggressiveRegressor(random_state=123)
+2025-09-10 19:11:46,791:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:47,187:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:47,187:INFO:Creating metrics dataframe
+2025-09-10 19:11:47,229:INFO:Initializing Huber Regressor
+2025-09-10 19:11:47,231:INFO:Total runtime is 0.9816121459007262 minutes
+2025-09-10 19:11:47,250:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:47,255:INFO:Initializing create_model()
+2025-09-10 19:11:47,255:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=huber, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:47,255:INFO:Checking exceptions
+2025-09-10 19:11:47,255:INFO:Importing libraries
+2025-09-10 19:11:47,255:INFO:Copying training dataset
+2025-09-10 19:11:47,296:INFO:Defining folds
+2025-09-10 19:11:47,296:INFO:Declaring metric variables
+2025-09-10 19:11:47,314:INFO:Importing untrained model
+2025-09-10 19:11:47,330:INFO:Huber Regressor Imported successfully
+2025-09-10 19:11:47,370:INFO:Starting cross validation
+2025-09-10 19:11:47,374:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:48,221:INFO:Calculating mean and std
+2025-09-10 19:11:48,226:INFO:Creating metrics dataframe
+2025-09-10 19:11:48,232:INFO:Uploading results into container
+2025-09-10 19:11:48,235:INFO:Uploading model into container now
+2025-09-10 19:11:48,236:INFO:_master_model_container: 10
+2025-09-10 19:11:48,236:INFO:_display_container: 2
+2025-09-10 19:11:48,238:INFO:HuberRegressor()
+2025-09-10 19:11:48,238:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:48,484:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:48,484:INFO:Creating metrics dataframe
+2025-09-10 19:11:48,509:INFO:Initializing K Neighbors Regressor
+2025-09-10 19:11:48,509:INFO:Total runtime is 1.0029143214225769 minutes
+2025-09-10 19:11:48,520:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:48,520:INFO:Initializing create_model()
+2025-09-10 19:11:48,520:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=knn, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:48,520:INFO:Checking exceptions
+2025-09-10 19:11:48,520:INFO:Importing libraries
+2025-09-10 19:11:48,520:INFO:Copying training dataset
+2025-09-10 19:11:48,543:INFO:Defining folds
+2025-09-10 19:11:48,545:INFO:Declaring metric variables
+2025-09-10 19:11:48,567:INFO:Importing untrained model
+2025-09-10 19:11:48,574:INFO:K Neighbors Regressor Imported successfully
+2025-09-10 19:11:48,590:INFO:Starting cross validation
+2025-09-10 19:11:48,599:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:49,392:INFO:Calculating mean and std
+2025-09-10 19:11:49,392:INFO:Creating metrics dataframe
+2025-09-10 19:11:49,438:INFO:Uploading results into container
+2025-09-10 19:11:49,438:INFO:Uploading model into container now
+2025-09-10 19:11:49,438:INFO:_master_model_container: 11
+2025-09-10 19:11:49,438:INFO:_display_container: 2
+2025-09-10 19:11:49,438:INFO:KNeighborsRegressor(n_jobs=-1)
+2025-09-10 19:11:49,438:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:49,989:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:49,989:INFO:Creating metrics dataframe
+2025-09-10 19:11:50,056:INFO:Initializing Decision Tree Regressor
+2025-09-10 19:11:50,058:INFO:Total runtime is 1.0287296136220296 minutes
+2025-09-10 19:11:50,073:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:50,073:INFO:Initializing create_model()
+2025-09-10 19:11:50,073:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=dt, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:50,073:INFO:Checking exceptions
+2025-09-10 19:11:50,073:INFO:Importing libraries
+2025-09-10 19:11:50,073:INFO:Copying training dataset
+2025-09-10 19:11:50,104:INFO:Defining folds
+2025-09-10 19:11:50,105:INFO:Declaring metric variables
+2025-09-10 19:11:50,120:INFO:Importing untrained model
+2025-09-10 19:11:50,137:INFO:Decision Tree Regressor Imported successfully
+2025-09-10 19:11:50,174:INFO:Starting cross validation
+2025-09-10 19:11:50,174:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:50,874:INFO:Calculating mean and std
+2025-09-10 19:11:50,874:INFO:Creating metrics dataframe
+2025-09-10 19:11:50,880:INFO:Uploading results into container
+2025-09-10 19:11:50,883:INFO:Uploading model into container now
+2025-09-10 19:11:50,883:INFO:_master_model_container: 12
+2025-09-10 19:11:50,883:INFO:_display_container: 2
+2025-09-10 19:11:50,883:INFO:DecisionTreeRegressor(random_state=123)
+2025-09-10 19:11:50,883:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:51,183:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:51,191:INFO:Creating metrics dataframe
+2025-09-10 19:11:51,231:INFO:Initializing Random Forest Regressor
+2025-09-10 19:11:51,232:INFO:Total runtime is 1.0483005841573079 minutes
+2025-09-10 19:11:51,248:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:51,248:INFO:Initializing create_model()
+2025-09-10 19:11:51,248:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=rf, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:51,252:INFO:Checking exceptions
+2025-09-10 19:11:51,252:INFO:Importing libraries
+2025-09-10 19:11:51,252:INFO:Copying training dataset
+2025-09-10 19:11:51,283:INFO:Defining folds
+2025-09-10 19:11:51,285:INFO:Declaring metric variables
+2025-09-10 19:11:51,308:INFO:Importing untrained model
+2025-09-10 19:11:51,327:INFO:Random Forest Regressor Imported successfully
+2025-09-10 19:11:51,355:INFO:Starting cross validation
+2025-09-10 19:11:51,360:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:54,391:INFO:Calculating mean and std
+2025-09-10 19:11:54,391:INFO:Creating metrics dataframe
+2025-09-10 19:11:54,401:INFO:Uploading results into container
+2025-09-10 19:11:54,401:INFO:Uploading model into container now
+2025-09-10 19:11:54,401:INFO:_master_model_container: 13
+2025-09-10 19:11:54,401:INFO:_display_container: 2
+2025-09-10 19:11:54,405:INFO:RandomForestRegressor(n_jobs=-1, random_state=123)
+2025-09-10 19:11:54,405:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:54,705:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:54,705:INFO:Creating metrics dataframe
+2025-09-10 19:11:54,735:INFO:Initializing Extra Trees Regressor
+2025-09-10 19:11:54,738:INFO:Total runtime is 1.1066846211751302 minutes
+2025-09-10 19:11:54,754:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:54,755:INFO:Initializing create_model()
+2025-09-10 19:11:54,756:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=et, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:54,756:INFO:Checking exceptions
+2025-09-10 19:11:54,756:INFO:Importing libraries
+2025-09-10 19:11:54,756:INFO:Copying training dataset
+2025-09-10 19:11:54,787:INFO:Defining folds
+2025-09-10 19:11:54,787:INFO:Declaring metric variables
+2025-09-10 19:11:54,795:INFO:Importing untrained model
+2025-09-10 19:11:54,814:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 19:11:54,843:INFO:Starting cross validation
+2025-09-10 19:11:54,846:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:56,874:INFO:Calculating mean and std
+2025-09-10 19:11:56,876:INFO:Creating metrics dataframe
+2025-09-10 19:11:56,883:INFO:Uploading results into container
+2025-09-10 19:11:56,883:INFO:Uploading model into container now
+2025-09-10 19:11:56,883:INFO:_master_model_container: 14
+2025-09-10 19:11:56,883:INFO:_display_container: 2
+2025-09-10 19:11:56,883:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 19:11:56,883:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:57,177:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:57,177:INFO:Creating metrics dataframe
+2025-09-10 19:11:57,257:INFO:Initializing AdaBoost Regressor
+2025-09-10 19:11:57,257:INFO:Total runtime is 1.1487106362978619 minutes
+2025-09-10 19:11:57,264:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:57,264:INFO:Initializing create_model()
+2025-09-10 19:11:57,264:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ada, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:57,271:INFO:Checking exceptions
+2025-09-10 19:11:57,272:INFO:Importing libraries
+2025-09-10 19:11:57,273:INFO:Copying training dataset
+2025-09-10 19:11:57,300:INFO:Defining folds
+2025-09-10 19:11:57,300:INFO:Declaring metric variables
+2025-09-10 19:11:57,317:INFO:Importing untrained model
+2025-09-10 19:11:57,330:INFO:AdaBoost Regressor Imported successfully
+2025-09-10 19:11:57,346:INFO:Starting cross validation
+2025-09-10 19:11:57,361:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:11:59,112:INFO:Calculating mean and std
+2025-09-10 19:11:59,112:INFO:Creating metrics dataframe
+2025-09-10 19:11:59,119:INFO:Uploading results into container
+2025-09-10 19:11:59,120:INFO:Uploading model into container now
+2025-09-10 19:11:59,120:INFO:_master_model_container: 15
+2025-09-10 19:11:59,120:INFO:_display_container: 2
+2025-09-10 19:11:59,120:INFO:AdaBoostRegressor(random_state=123)
+2025-09-10 19:11:59,120:INFO:create_model() successfully completed......................................
+2025-09-10 19:11:59,429:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:11:59,429:INFO:Creating metrics dataframe
+2025-09-10 19:11:59,462:INFO:Initializing Gradient Boosting Regressor
+2025-09-10 19:11:59,462:INFO:Total runtime is 1.1854692379633587 minutes
+2025-09-10 19:11:59,470:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:11:59,470:INFO:Initializing create_model()
+2025-09-10 19:11:59,470:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=gbr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:11:59,470:INFO:Checking exceptions
+2025-09-10 19:11:59,470:INFO:Importing libraries
+2025-09-10 19:11:59,470:INFO:Copying training dataset
+2025-09-10 19:11:59,493:INFO:Defining folds
+2025-09-10 19:11:59,493:INFO:Declaring metric variables
+2025-09-10 19:11:59,514:INFO:Importing untrained model
+2025-09-10 19:11:59,536:INFO:Gradient Boosting Regressor Imported successfully
+2025-09-10 19:11:59,558:INFO:Starting cross validation
+2025-09-10 19:11:59,570:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:12:01,765:INFO:Calculating mean and std
+2025-09-10 19:12:01,769:INFO:Creating metrics dataframe
+2025-09-10 19:12:01,772:INFO:Uploading results into container
+2025-09-10 19:12:01,772:INFO:Uploading model into container now
+2025-09-10 19:12:01,772:INFO:_master_model_container: 16
+2025-09-10 19:12:01,772:INFO:_display_container: 2
+2025-09-10 19:12:01,772:INFO:GradientBoostingRegressor(random_state=123)
+2025-09-10 19:12:01,772:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:02,074:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:12:02,074:INFO:Creating metrics dataframe
+2025-09-10 19:12:02,109:INFO:Initializing Extreme Gradient Boosting
+2025-09-10 19:12:02,109:INFO:Total runtime is 1.229590690135956 minutes
+2025-09-10 19:12:02,117:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:12:02,117:INFO:Initializing create_model()
+2025-09-10 19:12:02,117:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=xgboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:12:02,117:INFO:Checking exceptions
+2025-09-10 19:12:02,117:INFO:Importing libraries
+2025-09-10 19:12:02,117:INFO:Copying training dataset
+2025-09-10 19:12:02,148:INFO:Defining folds
+2025-09-10 19:12:02,148:INFO:Declaring metric variables
+2025-09-10 19:12:02,163:INFO:Importing untrained model
+2025-09-10 19:12:02,179:INFO:Extreme Gradient Boosting Imported successfully
+2025-09-10 19:12:02,261:INFO:Starting cross validation
+2025-09-10 19:12:02,266:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:12:04,300:INFO:Calculating mean and std
+2025-09-10 19:12:04,303:INFO:Creating metrics dataframe
+2025-09-10 19:12:04,308:INFO:Uploading results into container
+2025-09-10 19:12:04,308:INFO:Uploading model into container now
+2025-09-10 19:12:04,308:INFO:_master_model_container: 17
+2025-09-10 19:12:04,308:INFO:_display_container: 2
+2025-09-10 19:12:04,314:INFO:XGBRegressor(base_score=None, booster='gbtree', callbacks=None,
+             colsample_bylevel=None, colsample_bynode=None,
+             colsample_bytree=None, device='cpu', early_stopping_rounds=None,
+             enable_categorical=False, eval_metric=None, feature_types=None,
+             gamma=None, grow_policy=None, importance_type=None,
+             interaction_constraints=None, learning_rate=None, max_bin=None,
+             max_cat_threshold=None, max_cat_to_onehot=None,
+             max_delta_step=None, max_depth=None, max_leaves=None,
+             min_child_weight=None, missing=nan, monotone_constraints=None,
+             multi_strategy=None, n_estimators=None, n_jobs=-1,
+             num_parallel_tree=None, random_state=123, ...)
+2025-09-10 19:12:04,314:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:04,621:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:12:04,621:INFO:Creating metrics dataframe
+2025-09-10 19:12:04,652:INFO:Initializing Light Gradient Boosting Machine
+2025-09-10 19:12:04,652:INFO:Total runtime is 1.2719706137975058 minutes
+2025-09-10 19:12:04,662:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:12:04,662:INFO:Initializing create_model()
+2025-09-10 19:12:04,662:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=lightgbm, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:12:04,662:INFO:Checking exceptions
+2025-09-10 19:12:04,662:INFO:Importing libraries
+2025-09-10 19:12:04,662:INFO:Copying training dataset
+2025-09-10 19:12:04,688:INFO:Defining folds
+2025-09-10 19:12:04,690:INFO:Declaring metric variables
+2025-09-10 19:12:04,718:INFO:Importing untrained model
+2025-09-10 19:12:04,746:INFO:Light Gradient Boosting Machine Imported successfully
+2025-09-10 19:12:04,764:INFO:Starting cross validation
+2025-09-10 19:12:04,775:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:12:06,698:INFO:Calculating mean and std
+2025-09-10 19:12:06,702:INFO:Creating metrics dataframe
+2025-09-10 19:12:06,706:INFO:Uploading results into container
+2025-09-10 19:12:06,708:INFO:Uploading model into container now
+2025-09-10 19:12:06,708:INFO:_master_model_container: 18
+2025-09-10 19:12:06,710:INFO:_display_container: 2
+2025-09-10 19:12:06,710:INFO:LGBMRegressor(n_jobs=-1, random_state=123)
+2025-09-10 19:12:06,712:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:07,015:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:12:07,015:INFO:Creating metrics dataframe
+2025-09-10 19:12:07,058:INFO:Initializing CatBoost Regressor
+2025-09-10 19:12:07,058:INFO:Total runtime is 1.3120596647262575 minutes
+2025-09-10 19:12:07,074:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:12:07,074:INFO:Initializing create_model()
+2025-09-10 19:12:07,074:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=catboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:12:07,074:INFO:Checking exceptions
+2025-09-10 19:12:07,074:INFO:Importing libraries
+2025-09-10 19:12:07,074:INFO:Copying training dataset
+2025-09-10 19:12:07,111:INFO:Defining folds
+2025-09-10 19:12:07,111:INFO:Declaring metric variables
+2025-09-10 19:12:07,126:INFO:Importing untrained model
+2025-09-10 19:12:07,151:INFO:CatBoost Regressor Imported successfully
+2025-09-10 19:12:07,176:INFO:Starting cross validation
+2025-09-10 19:12:07,180:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:12:21,455:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\model_selection\_validation.py:547: FitFailedWarning: 
+4 fits failed out of a total of 10.
+The score on these train-test partitions for these parameters will be set to 0.0.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+4 fits failed with the following error:
+Traceback (most recent call last):
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\model_selection\_validation.py", line 895, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\pycaret\internal\pipeline.py", line 278, in fit
+    fitted_estimator = self._memory_fit(
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\joblib\memory.py", line 353, in __call__
+    return self.func(*args, **kwargs)
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\pycaret\internal\pipeline.py", line 69, in _fit_one
+    transformer.fit(*args)
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\catboost\core.py", line 5827, in fit
+    return self._fit(X, y, cat_features, text_features, embedding_features, None, sample_weight, None, None, None, None, baseline,
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\catboost\core.py", line 2400, in _fit
+    self._train(
+  File "c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\catboost\core.py", line 1780, in _train
+    self._object._train(train_pool, test_pool, params, allow_clear_pool, init_model._object if init_model else None)
+  File "_catboost.pyx", line 4833, in _catboost._CatBoost._train
+  File "_catboost.pyx", line 4882, in _catboost._CatBoost._train
+_catboost.CatBoostError: C:/Go_Agent/pipelines/BuildMaster/catboost.git/catboost/libs/train_lib/dir_helper.cpp:20: Can't create train working dir: catboost_info
+
+
+2025-09-10 19:12:21,455:INFO:Calculating mean and std
+2025-09-10 19:12:21,459:INFO:Creating metrics dataframe
+2025-09-10 19:12:21,463:INFO:Uploading results into container
+2025-09-10 19:12:21,465:INFO:Uploading model into container now
+2025-09-10 19:12:21,467:INFO:_master_model_container: 19
+2025-09-10 19:12:21,467:INFO:_display_container: 2
+2025-09-10 19:12:21,467:INFO:<catboost.core.CatBoostRegressor object at 0x000002090842CDC0>
+2025-09-10 19:12:21,467:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:21,663:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:12:21,664:INFO:Creating metrics dataframe
+2025-09-10 19:12:21,681:INFO:Initializing Dummy Regressor
+2025-09-10 19:12:21,686:INFO:Total runtime is 1.5558581550916037 minutes
+2025-09-10 19:12:21,688:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:12:21,688:INFO:Initializing create_model()
+2025-09-10 19:12:21,688:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=dummy, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020908DA7EB0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:12:21,688:INFO:Checking exceptions
+2025-09-10 19:12:21,688:INFO:Importing libraries
+2025-09-10 19:12:21,688:INFO:Copying training dataset
+2025-09-10 19:12:21,708:INFO:Defining folds
+2025-09-10 19:12:21,708:INFO:Declaring metric variables
+2025-09-10 19:12:21,715:INFO:Importing untrained model
+2025-09-10 19:12:21,729:INFO:Dummy Regressor Imported successfully
+2025-09-10 19:12:21,747:INFO:Starting cross validation
+2025-09-10 19:12:21,753:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:12:22,418:INFO:Calculating mean and std
+2025-09-10 19:12:22,418:INFO:Creating metrics dataframe
+2025-09-10 19:12:22,426:INFO:Uploading results into container
+2025-09-10 19:12:22,426:INFO:Uploading model into container now
+2025-09-10 19:12:22,426:INFO:_master_model_container: 20
+2025-09-10 19:12:22,426:INFO:_display_container: 2
+2025-09-10 19:12:22,426:INFO:DummyRegressor()
+2025-09-10 19:12:22,426:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:22,795:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:12:22,795:INFO:Creating metrics dataframe
+2025-09-10 19:12:22,837:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\pycaret\internal\pycaret_experiment\supervised_experiment.py:323: FutureWarning: Styler.applymap has been deprecated. Use Styler.map instead.
+
+2025-09-10 19:12:22,861:INFO:Initializing create_model()
+2025-09-10 19:12:22,861:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:12:22,861:INFO:Checking exceptions
+2025-09-10 19:12:22,874:INFO:Importing libraries
+2025-09-10 19:12:22,874:INFO:Copying training dataset
+2025-09-10 19:12:22,894:INFO:Defining folds
+2025-09-10 19:12:22,894:INFO:Declaring metric variables
+2025-09-10 19:12:22,894:INFO:Importing untrained model
+2025-09-10 19:12:22,894:INFO:Declaring custom model
+2025-09-10 19:12:22,894:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 19:12:22,901:INFO:Cross validation set to False
+2025-09-10 19:12:22,901:INFO:Fitting Model
+2025-09-10 19:12:23,384:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 19:12:23,384:INFO:create_model() successfully completed......................................
+2025-09-10 19:12:23,928:INFO:_master_model_container: 20
+2025-09-10 19:12:23,928:INFO:_display_container: 2
+2025-09-10 19:12:23,932:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 19:12:23,933:INFO:compare_models() successfully completed......................................
+2025-09-10 19:36:36,539:INFO:Initializing create_model()
+2025-09-10 19:36:36,541:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=gbr, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:36:36,541:INFO:Checking exceptions
+2025-09-10 19:36:36,670:INFO:Importing libraries
+2025-09-10 19:36:36,670:INFO:Copying training dataset
+2025-09-10 19:36:36,727:INFO:Defining folds
+2025-09-10 19:36:36,727:INFO:Declaring metric variables
+2025-09-10 19:36:36,741:INFO:Importing untrained model
+2025-09-10 19:36:36,763:INFO:Gradient Boosting Regressor Imported successfully
+2025-09-10 19:36:36,813:INFO:Starting cross validation
+2025-09-10 19:36:36,829:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:37:26,326:INFO:Calculating mean and std
+2025-09-10 19:37:26,326:INFO:Creating metrics dataframe
+2025-09-10 19:37:26,357:INFO:Finalizing model
+2025-09-10 19:37:27,446:INFO:Uploading results into container
+2025-09-10 19:37:27,451:INFO:Uploading model into container now
+2025-09-10 19:37:27,517:INFO:_master_model_container: 21
+2025-09-10 19:37:27,517:INFO:_display_container: 3
+2025-09-10 19:37:27,520:INFO:GradientBoostingRegressor(random_state=123)
+2025-09-10 19:37:27,520:INFO:create_model() successfully completed......................................
+2025-09-10 19:37:45,642:INFO:Initializing tune_model()
+2025-09-10 19:37:45,645:INFO:tune_model(estimator=GradientBoostingRegressor(random_state=123), fold=None, round=4, n_iter=10, custom_grid=None, optimize=R2, custom_scorer=None, search_library=scikit-learn, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={}, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>)
+2025-09-10 19:37:45,645:INFO:Checking exceptions
+2025-09-10 19:37:45,734:INFO:Copying training dataset
+2025-09-10 19:37:45,781:INFO:Checking base model
+2025-09-10 19:37:45,783:INFO:Base model : Gradient Boosting Regressor
+2025-09-10 19:37:45,817:INFO:Declaring metric variables
+2025-09-10 19:37:45,869:INFO:Defining Hyperparameters
+2025-09-10 19:37:46,616:INFO:Tuning with n_jobs=-1
+2025-09-10 19:37:46,616:INFO:Initializing RandomizedSearchCV
+2025-09-10 19:38:01,834:INFO:best_params: {'actual_estimator__subsample': 0.85, 'actual_estimator__n_estimators': 230, 'actual_estimator__min_samples_split': 5, 'actual_estimator__min_samples_leaf': 5, 'actual_estimator__min_impurity_decrease': 0.02, 'actual_estimator__max_features': 1.0, 'actual_estimator__max_depth': 7, 'actual_estimator__learning_rate': 0.15}
+2025-09-10 19:38:01,834:INFO:Hyperparameter search completed
+2025-09-10 19:38:01,834:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:38:01,838:INFO:Initializing create_model()
+2025-09-10 19:38:01,838:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=GradientBoostingRegressor(random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x0000020906191180>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'subsample': 0.85, 'n_estimators': 230, 'min_samples_split': 5, 'min_samples_leaf': 5, 'min_impurity_decrease': 0.02, 'max_features': 1.0, 'max_depth': 7, 'learning_rate': 0.15})
+2025-09-10 19:38:01,838:INFO:Checking exceptions
+2025-09-10 19:38:01,840:INFO:Importing libraries
+2025-09-10 19:38:01,841:INFO:Copying training dataset
+2025-09-10 19:38:01,861:INFO:Defining folds
+2025-09-10 19:38:01,861:INFO:Declaring metric variables
+2025-09-10 19:38:01,871:INFO:Importing untrained model
+2025-09-10 19:38:01,871:INFO:Declaring custom model
+2025-09-10 19:38:01,894:INFO:Gradient Boosting Regressor Imported successfully
+2025-09-10 19:38:01,921:INFO:Starting cross validation
+2025-09-10 19:38:01,927:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:38:04,514:INFO:Calculating mean and std
+2025-09-10 19:38:04,518:INFO:Creating metrics dataframe
+2025-09-10 19:38:04,532:INFO:Finalizing model
+2025-09-10 19:38:05,812:INFO:Uploading results into container
+2025-09-10 19:38:05,814:INFO:Uploading model into container now
+2025-09-10 19:38:05,818:INFO:_master_model_container: 22
+2025-09-10 19:38:05,818:INFO:_display_container: 4
+2025-09-10 19:38:05,822:INFO:GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85)
+2025-09-10 19:38:05,824:INFO:create_model() successfully completed......................................
+2025-09-10 19:38:06,130:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:38:06,130:INFO:choose_better activated
+2025-09-10 19:38:06,138:INFO:SubProcess create_model() called ==================================
+2025-09-10 19:38:06,147:INFO:Initializing create_model()
+2025-09-10 19:38:06,147:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=GradientBoostingRegressor(random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 19:38:06,147:INFO:Checking exceptions
+2025-09-10 19:38:06,155:INFO:Importing libraries
+2025-09-10 19:38:06,155:INFO:Copying training dataset
+2025-09-10 19:38:06,191:INFO:Defining folds
+2025-09-10 19:38:06,191:INFO:Declaring metric variables
+2025-09-10 19:38:06,191:INFO:Importing untrained model
+2025-09-10 19:38:06,191:INFO:Declaring custom model
+2025-09-10 19:38:06,200:INFO:Gradient Boosting Regressor Imported successfully
+2025-09-10 19:38:06,200:INFO:Starting cross validation
+2025-09-10 19:38:06,206:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 19:38:08,455:INFO:Calculating mean and std
+2025-09-10 19:38:08,455:INFO:Creating metrics dataframe
+2025-09-10 19:38:08,462:INFO:Finalizing model
+2025-09-10 19:38:09,387:INFO:Uploading results into container
+2025-09-10 19:38:09,387:INFO:Uploading model into container now
+2025-09-10 19:38:09,387:INFO:_master_model_container: 23
+2025-09-10 19:38:09,387:INFO:_display_container: 5
+2025-09-10 19:38:09,387:INFO:GradientBoostingRegressor(random_state=123)
+2025-09-10 19:38:09,387:INFO:create_model() successfully completed......................................
+2025-09-10 19:38:09,698:INFO:SubProcess create_model() end ==================================
+2025-09-10 19:38:09,705:INFO:GradientBoostingRegressor(random_state=123) result for R2 is 0.9344
+2025-09-10 19:38:09,707:INFO:GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85) result for R2 is 0.9379
+2025-09-10 19:38:09,707:INFO:GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85) is best model
+2025-09-10 19:38:09,707:INFO:choose_better completed
+2025-09-10 19:38:09,739:INFO:_master_model_container: 23
+2025-09-10 19:38:09,740:INFO:_display_container: 4
+2025-09-10 19:38:09,741:INFO:GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85)
+2025-09-10 19:38:09,741:INFO:tune_model() successfully completed......................................
+2025-09-10 19:38:22,172:INFO:Initializing evaluate_model()
+2025-09-10 19:38:22,174:INFO:evaluate_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2025-09-10 19:38:22,230:INFO:Initializing plot_model()
+2025-09-10 19:38:22,230:INFO:plot_model(plot=pipeline, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:22,230:INFO:Checking exceptions
+2025-09-10 19:38:22,260:INFO:Preloading libraries
+2025-09-10 19:38:22,365:INFO:Copying training dataset
+2025-09-10 19:38:22,365:INFO:Plot type: pipeline
+2025-09-10 19:38:23,340:INFO:Visual Rendered Successfully
+2025-09-10 19:38:23,686:INFO:plot_model() successfully completed......................................
+2025-09-10 19:38:27,624:INFO:Initializing plot_model()
+2025-09-10 19:38:27,626:INFO:plot_model(plot=parameter, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:27,626:INFO:Checking exceptions
+2025-09-10 19:38:27,646:INFO:Preloading libraries
+2025-09-10 19:38:27,727:INFO:Copying training dataset
+2025-09-10 19:38:27,727:INFO:Plot type: parameter
+2025-09-10 19:38:27,743:INFO:Visual Rendered Successfully
+2025-09-10 19:38:28,121:INFO:plot_model() successfully completed......................................
+2025-09-10 19:38:29,732:INFO:Initializing plot_model()
+2025-09-10 19:38:29,734:INFO:plot_model(plot=residuals, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:29,734:INFO:Checking exceptions
+2025-09-10 19:38:29,749:INFO:Preloading libraries
+2025-09-10 19:38:29,855:INFO:Copying training dataset
+2025-09-10 19:38:29,855:INFO:Plot type: residuals
+2025-09-10 19:38:30,517:INFO:Fitting Model
+2025-09-10 19:38:30,517:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning: X does not have valid feature names, but GradientBoostingRegressor was fitted with feature names
+
+2025-09-10 19:38:30,677:INFO:Scoring test/hold-out set
+2025-09-10 19:38:32,318:INFO:Visual Rendered Successfully
+2025-09-10 19:38:32,635:INFO:plot_model() successfully completed......................................
+2025-09-10 19:38:32,893:INFO:Initializing plot_model()
+2025-09-10 19:38:32,895:INFO:plot_model(plot=error, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:32,897:INFO:Checking exceptions
+2025-09-10 19:38:32,905:INFO:Preloading libraries
+2025-09-10 19:38:32,964:INFO:Copying training dataset
+2025-09-10 19:38:32,964:INFO:Plot type: error
+2025-09-10 19:38:33,497:INFO:Fitting Model
+2025-09-10 19:38:33,497:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning: X does not have valid feature names, but GradientBoostingRegressor was fitted with feature names
+
+2025-09-10 19:38:33,505:INFO:Scoring test/hold-out set
+2025-09-10 19:38:34,136:INFO:Visual Rendered Successfully
+2025-09-10 19:38:34,610:INFO:plot_model() successfully completed......................................
+2025-09-10 19:38:34,691:INFO:Initializing plot_model()
+2025-09-10 19:38:34,694:INFO:plot_model(plot=cooks, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:34,694:INFO:Checking exceptions
+2025-09-10 19:38:34,705:INFO:Preloading libraries
+2025-09-10 19:38:34,742:INFO:Copying training dataset
+2025-09-10 19:38:34,742:INFO:Plot type: cooks
+2025-09-10 19:38:35,013:INFO:Fitting Model
+2025-09-10 19:38:35,855:INFO:Visual Rendered Successfully
+2025-09-10 19:38:36,205:INFO:plot_model() successfully completed......................................
+2025-09-10 19:38:36,341:INFO:Initializing plot_model()
+2025-09-10 19:38:36,341:INFO:plot_model(plot=rfe, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:38:36,341:INFO:Checking exceptions
+2025-09-10 19:38:36,358:INFO:Preloading libraries
+2025-09-10 19:38:36,407:INFO:Copying training dataset
+2025-09-10 19:38:36,407:INFO:Plot type: rfe
+2025-09-10 19:38:36,790:INFO:Fitting Model
+2025-09-10 19:46:37,823:INFO:Initializing save_model()
+2025-09-10 19:46:37,823:INFO:save_model(model=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), model_name=modelo_gbr_final, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\guzag\AppData\Local\Temp\joblib),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep'...
+                                             'px_height', 'px_width', 'ram',
+                                             'sc_h', 'sc_w', 'talk_time',
+                                             'three_g', 'touch_screen',
+                                             'wifi'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2025-09-10 19:46:37,823:INFO:Adding model into prep_pipe
+2025-09-10 19:46:37,911:INFO:modelo_gbr_final.pkl saved in current working directory
+2025-09-10 19:46:37,958:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 GradientBoostingRegressor(learning_rate=0.15, max_depth=7,
+                                           max_features=1.0,
+                                           min_impurity_decrease=0.02,
+                                           min_samples_leaf=5,
+                                           min_samples_split=5,
+                                           n_estimators=230, random_state=123,
+                                           subsample=0.85))])
+2025-09-10 19:46:37,958:INFO:save_model() successfully completed......................................
+2025-09-10 19:46:38,626:INFO:Initializing save_model()
+2025-09-10 19:46:38,626:INFO:save_model(model=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), model_name=modelo_gbr_final, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\guzag\AppData\Local\Temp\joblib),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep'...
+                                             'px_height', 'px_width', 'ram',
+                                             'sc_h', 'sc_w', 'talk_time',
+                                             'three_g', 'touch_screen',
+                                             'wifi'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2025-09-10 19:46:38,626:INFO:Adding model into prep_pipe
+2025-09-10 19:46:38,679:INFO:modelo_gbr_final.pkl saved in current working directory
+2025-09-10 19:46:38,710:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 GradientBoostingRegressor(learning_rate=0.15, max_depth=7,
+                                           max_features=1.0,
+                                           min_impurity_decrease=0.02,
+                                           min_samples_leaf=5,
+                                           min_samples_split=5,
+                                           n_estimators=230, random_state=123,
+                                           subsample=0.85))])
+2025-09-10 19:46:38,710:INFO:save_model() successfully completed......................................
+2025-09-10 19:47:04,311:INFO:Initializing plot_model()
+2025-09-10 19:47:04,313:INFO:plot_model(plot=vc, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:47:04,313:INFO:Checking exceptions
+2025-09-10 19:47:04,333:INFO:Preloading libraries
+2025-09-10 19:47:04,408:INFO:Copying training dataset
+2025-09-10 19:47:04,408:INFO:Plot type: vc
+2025-09-10 19:47:04,408:INFO:Determining param_name
+2025-09-10 19:47:04,408:INFO:param_name: alpha
+2025-09-10 19:47:04,715:INFO:Fitting Model
+2025-09-10 19:47:40,746:INFO:Visual Rendered Successfully
+2025-09-10 19:47:41,236:INFO:plot_model() successfully completed......................................
+2025-09-10 19:48:03,096:INFO:Initializing plot_model()
+2025-09-10 19:48:03,096:INFO:plot_model(plot=parameter, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:48:03,096:INFO:Checking exceptions
+2025-09-10 19:48:03,113:INFO:Preloading libraries
+2025-09-10 19:48:03,155:INFO:Copying training dataset
+2025-09-10 19:48:03,155:INFO:Plot type: parameter
+2025-09-10 19:48:03,162:INFO:Visual Rendered Successfully
+2025-09-10 19:48:03,743:INFO:plot_model() successfully completed......................................
+2025-09-10 19:48:15,436:INFO:Initializing plot_model()
+2025-09-10 19:48:15,437:INFO:plot_model(plot=tree, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:48:15,437:INFO:Checking exceptions
+2025-09-10 19:48:59,645:INFO:Initializing plot_model()
+2025-09-10 19:48:59,645:INFO:plot_model(plot=feature_all, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:48:59,646:INFO:Checking exceptions
+2025-09-10 19:48:59,653:INFO:Preloading libraries
+2025-09-10 19:48:59,688:INFO:Copying training dataset
+2025-09-10 19:48:59,688:INFO:Plot type: feature_all
+2025-09-10 19:48:59,712:WARNING:No coef_ found. Trying feature_importances_
+2025-09-10 19:49:00,032:INFO:Visual Rendered Successfully
+2025-09-10 19:49:00,205:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:15,394:INFO:Initializing plot_model()
+2025-09-10 19:50:15,394:INFO:plot_model(plot=feature, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:15,394:INFO:Checking exceptions
+2025-09-10 19:50:15,403:INFO:Preloading libraries
+2025-09-10 19:50:15,432:INFO:Copying training dataset
+2025-09-10 19:50:15,432:INFO:Plot type: feature
+2025-09-10 19:50:15,432:WARNING:No coef_ found. Trying feature_importances_
+2025-09-10 19:50:15,655:INFO:Visual Rendered Successfully
+2025-09-10 19:50:15,838:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:18,566:INFO:Initializing plot_model()
+2025-09-10 19:50:18,567:INFO:plot_model(plot=feature_all, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:18,568:INFO:Checking exceptions
+2025-09-10 19:50:18,573:INFO:Preloading libraries
+2025-09-10 19:50:18,601:INFO:Copying training dataset
+2025-09-10 19:50:18,602:INFO:Plot type: feature_all
+2025-09-10 19:50:18,612:WARNING:No coef_ found. Trying feature_importances_
+2025-09-10 19:50:18,930:INFO:Visual Rendered Successfully
+2025-09-10 19:50:19,106:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:20,950:INFO:Initializing plot_model()
+2025-09-10 19:50:20,950:INFO:plot_model(plot=feature, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:20,951:INFO:Checking exceptions
+2025-09-10 19:50:20,959:INFO:Preloading libraries
+2025-09-10 19:50:20,990:INFO:Copying training dataset
+2025-09-10 19:50:20,991:INFO:Plot type: feature
+2025-09-10 19:50:20,991:WARNING:No coef_ found. Trying feature_importances_
+2025-09-10 19:50:21,223:INFO:Visual Rendered Successfully
+2025-09-10 19:50:21,413:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:23,126:INFO:Initializing plot_model()
+2025-09-10 19:50:23,126:INFO:plot_model(plot=vc, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:23,127:INFO:Checking exceptions
+2025-09-10 19:50:23,135:INFO:Preloading libraries
+2025-09-10 19:50:23,167:INFO:Copying training dataset
+2025-09-10 19:50:23,168:INFO:Plot type: vc
+2025-09-10 19:50:23,168:INFO:Determining param_name
+2025-09-10 19:50:23,168:INFO:param_name: alpha
+2025-09-10 19:50:23,357:INFO:Fitting Model
+2025-09-10 19:50:35,073:INFO:Visual Rendered Successfully
+2025-09-10 19:50:35,254:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:37,615:INFO:Initializing plot_model()
+2025-09-10 19:50:37,615:INFO:plot_model(plot=manifold, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:37,616:INFO:Checking exceptions
+2025-09-10 19:50:37,624:INFO:Preloading libraries
+2025-09-10 19:50:37,653:INFO:Copying training dataset
+2025-09-10 19:50:37,653:INFO:Plot type: manifold
+2025-09-10 19:50:37,913:INFO:Fitting & Transforming Model
+2025-09-10 19:50:45,073:INFO:Visual Rendered Successfully
+2025-09-10 19:50:45,317:INFO:plot_model() successfully completed......................................
+2025-09-10 19:50:49,318:INFO:Initializing plot_model()
+2025-09-10 19:50:49,318:INFO:plot_model(plot=learning, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:50:49,318:INFO:Checking exceptions
+2025-09-10 19:50:49,331:INFO:Preloading libraries
+2025-09-10 19:50:49,407:INFO:Copying training dataset
+2025-09-10 19:50:49,407:INFO:Plot type: learning
+2025-09-10 19:50:49,579:INFO:Fitting Model
+2025-09-10 19:51:00,593:INFO:Visual Rendered Successfully
+2025-09-10 19:51:00,789:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:06,565:INFO:Initializing plot_model()
+2025-09-10 19:51:06,566:INFO:plot_model(plot=residuals_interactive, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:06,566:INFO:Checking exceptions
+2025-09-10 19:51:06,573:INFO:Preloading libraries
+2025-09-10 19:51:06,628:INFO:Copying training dataset
+2025-09-10 19:51:06,628:INFO:Plot type: residuals_interactive
+2025-09-10 19:51:06,894:INFO:Calculated model residuals
+2025-09-10 19:51:09,747:INFO:Calculated Tunkey-Anscombe Plot
+2025-09-10 19:51:10,244:INFO:Calculated Normal QQ Plot
+2025-09-10 19:51:10,905:INFO:Calculated Scale-Location Plot
+2025-09-10 19:51:11,596:INFO:Calculated Residual vs Leverage Plot inc. Cook's distance
+2025-09-10 19:51:11,904:INFO:Visual Rendered Successfully
+2025-09-10 19:51:12,112:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:12,170:INFO:Initializing plot_model()
+2025-09-10 19:51:12,170:INFO:plot_model(plot=pipeline, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:12,170:INFO:Checking exceptions
+2025-09-10 19:51:12,179:INFO:Preloading libraries
+2025-09-10 19:51:12,213:INFO:Copying training dataset
+2025-09-10 19:51:12,213:INFO:Plot type: pipeline
+2025-09-10 19:51:12,533:INFO:Visual Rendered Successfully
+2025-09-10 19:51:12,721:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:20,104:INFO:Initializing plot_model()
+2025-09-10 19:51:20,105:INFO:plot_model(plot=parameter, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:20,105:INFO:Checking exceptions
+2025-09-10 19:51:20,113:INFO:Preloading libraries
+2025-09-10 19:51:20,143:INFO:Copying training dataset
+2025-09-10 19:51:20,163:INFO:Plot type: parameter
+2025-09-10 19:51:20,163:INFO:Visual Rendered Successfully
+2025-09-10 19:51:20,365:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:21,798:INFO:Initializing plot_model()
+2025-09-10 19:51:21,798:INFO:plot_model(plot=residuals, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:21,798:INFO:Checking exceptions
+2025-09-10 19:51:21,806:INFO:Preloading libraries
+2025-09-10 19:51:21,835:INFO:Copying training dataset
+2025-09-10 19:51:21,835:INFO:Plot type: residuals
+2025-09-10 19:51:22,038:INFO:Fitting Model
+2025-09-10 19:51:22,038:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning:
+
+X does not have valid feature names, but GradientBoostingRegressor was fitted with feature names
+
+
+2025-09-10 19:51:22,105:INFO:Scoring test/hold-out set
+2025-09-10 19:51:22,728:INFO:Visual Rendered Successfully
+2025-09-10 19:51:22,935:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:25,430:INFO:Initializing plot_model()
+2025-09-10 19:51:25,431:INFO:plot_model(plot=error, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:25,431:INFO:Checking exceptions
+2025-09-10 19:51:25,440:INFO:Preloading libraries
+2025-09-10 19:51:25,472:INFO:Copying training dataset
+2025-09-10 19:51:25,472:INFO:Plot type: error
+2025-09-10 19:51:25,646:INFO:Fitting Model
+2025-09-10 19:51:25,646:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning:
+
+X does not have valid feature names, but GradientBoostingRegressor was fitted with feature names
+
+
+2025-09-10 19:51:25,646:INFO:Scoring test/hold-out set
+2025-09-10 19:51:26,000:INFO:Visual Rendered Successfully
+2025-09-10 19:51:26,203:INFO:plot_model() successfully completed......................................
+2025-09-10 19:51:31,430:INFO:Initializing plot_model()
+2025-09-10 19:51:31,430:INFO:plot_model(plot=tree, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:51:31,430:INFO:Checking exceptions
+2025-09-10 19:53:20,517:INFO:Initializing plot_model()
+2025-09-10 19:53:20,517:INFO:plot_model(plot=residuals_interactive, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 19:53:20,517:INFO:Checking exceptions
+2025-09-10 19:53:20,526:INFO:Preloading libraries
+2025-09-10 19:53:20,557:INFO:Copying training dataset
+2025-09-10 19:53:20,558:INFO:Plot type: residuals_interactive
+2025-09-10 19:53:20,819:INFO:Calculated model residuals
+2025-09-10 19:53:21,494:INFO:Calculated Tunkey-Anscombe Plot
+2025-09-10 19:53:21,883:INFO:Calculated Normal QQ Plot
+2025-09-10 19:53:22,443:INFO:Calculated Scale-Location Plot
+2025-09-10 19:53:23,247:INFO:Calculated Residual vs Leverage Plot inc. Cook's distance
+2025-09-10 19:53:23,691:INFO:Visual Rendered Successfully
+2025-09-10 19:53:23,908:INFO:plot_model() successfully completed......................................
+2025-09-10 20:06:47,315:INFO:Initializing create_model()
+2025-09-10 20:06:47,317:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=et, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 20:06:47,317:INFO:Checking exceptions
+2025-09-10 20:06:47,436:INFO:Importing libraries
+2025-09-10 20:06:47,438:INFO:Copying training dataset
+2025-09-10 20:06:47,533:INFO:Defining folds
+2025-09-10 20:06:47,535:INFO:Declaring metric variables
+2025-09-10 20:06:47,575:INFO:Importing untrained model
+2025-09-10 20:06:47,603:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 20:06:47,647:INFO:Starting cross validation
+2025-09-10 20:06:47,659:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 20:07:14,578:INFO:Calculating mean and std
+2025-09-10 20:07:14,590:INFO:Creating metrics dataframe
+2025-09-10 20:07:14,649:INFO:Finalizing model
+2025-09-10 20:07:15,065:INFO:Uploading results into container
+2025-09-10 20:07:15,070:INFO:Uploading model into container now
+2025-09-10 20:07:15,097:INFO:_master_model_container: 24
+2025-09-10 20:07:15,097:INFO:_display_container: 5
+2025-09-10 20:07:15,106:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 20:07:15,106:INFO:create_model() successfully completed......................................
+2025-09-10 20:07:24,678:INFO:Initializing plot_model()
+2025-09-10 20:07:24,678:INFO:plot_model(plot=residuals, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=GradientBoostingRegressor(learning_rate=0.15, max_depth=7, max_features=1.0,
+                          min_impurity_decrease=0.02, min_samples_leaf=5,
+                          min_samples_split=5, n_estimators=230,
+                          random_state=123, subsample=0.85), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 20:07:24,684:INFO:Checking exceptions
+2025-09-10 20:07:24,694:INFO:Preloading libraries
+2025-09-10 20:07:24,741:INFO:Copying training dataset
+2025-09-10 20:07:24,741:INFO:Plot type: residuals
+2025-09-10 20:07:25,089:INFO:Fitting Model
+2025-09-10 20:07:25,089:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning:
+
+X does not have valid feature names, but GradientBoostingRegressor was fitted with feature names
+
+
+2025-09-10 20:07:25,207:INFO:Scoring test/hold-out set
+2025-09-10 20:07:26,365:INFO:Visual Rendered Successfully
+2025-09-10 20:07:26,770:INFO:plot_model() successfully completed......................................
+2025-09-10 20:09:07,380:INFO:Initializing create_model()
+2025-09-10 20:09:07,380:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=et, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 20:09:07,380:INFO:Checking exceptions
+2025-09-10 20:09:07,448:INFO:Importing libraries
+2025-09-10 20:09:07,448:INFO:Copying training dataset
+2025-09-10 20:09:07,476:INFO:Defining folds
+2025-09-10 20:09:07,476:INFO:Declaring metric variables
+2025-09-10 20:09:07,492:INFO:Importing untrained model
+2025-09-10 20:09:07,505:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 20:09:07,537:INFO:Starting cross validation
+2025-09-10 20:09:07,542:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 20:09:09,923:INFO:Calculating mean and std
+2025-09-10 20:09:09,923:INFO:Creating metrics dataframe
+2025-09-10 20:09:09,941:INFO:Finalizing model
+2025-09-10 20:09:10,454:INFO:Uploading results into container
+2025-09-10 20:09:10,458:INFO:Uploading model into container now
+2025-09-10 20:09:10,490:INFO:_master_model_container: 25
+2025-09-10 20:09:10,490:INFO:_display_container: 6
+2025-09-10 20:09:10,490:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 20:09:10,497:INFO:create_model() successfully completed......................................
+2025-09-10 20:09:18,186:INFO:Initializing tune_model()
+2025-09-10 20:09:18,186:INFO:tune_model(estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), fold=None, round=4, n_iter=10, custom_grid=None, optimize=R2, custom_scorer=None, search_library=scikit-learn, search_algorithm=None, early_stopping=False, early_stopping_max_iters=10, choose_better=True, fit_kwargs=None, groups=None, return_tuner=False, verbose=True, tuner_verbose=True, return_train_score=False, kwargs={}, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>)
+2025-09-10 20:09:18,186:INFO:Checking exceptions
+2025-09-10 20:09:18,268:INFO:Copying training dataset
+2025-09-10 20:09:18,289:INFO:Checking base model
+2025-09-10 20:09:18,291:INFO:Base model : Extra Trees Regressor
+2025-09-10 20:09:18,309:INFO:Declaring metric variables
+2025-09-10 20:09:18,325:INFO:Defining Hyperparameters
+2025-09-10 20:09:18,817:INFO:Tuning with n_jobs=-1
+2025-09-10 20:09:18,817:INFO:Initializing RandomizedSearchCV
+2025-09-10 20:09:43,229:INFO:best_params: {'actual_estimator__n_estimators': 100, 'actual_estimator__min_samples_split': 7, 'actual_estimator__min_samples_leaf': 4, 'actual_estimator__min_impurity_decrease': 0.1, 'actual_estimator__max_features': 1.0, 'actual_estimator__max_depth': 9, 'actual_estimator__criterion': 'squared_error', 'actual_estimator__bootstrap': True}
+2025-09-10 20:09:43,229:INFO:Hyperparameter search completed
+2025-09-10 20:09:43,229:INFO:SubProcess create_model() called ==================================
+2025-09-10 20:09:43,229:INFO:Initializing create_model()
+2025-09-10 20:09:43,229:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x000002090350BF70>, model_only=True, return_train_score=False, error_score=0.0, kwargs={'n_estimators': 100, 'min_samples_split': 7, 'min_samples_leaf': 4, 'min_impurity_decrease': 0.1, 'max_features': 1.0, 'max_depth': 9, 'criterion': 'squared_error', 'bootstrap': True})
+2025-09-10 20:09:43,229:INFO:Checking exceptions
+2025-09-10 20:09:43,229:INFO:Importing libraries
+2025-09-10 20:09:43,237:INFO:Copying training dataset
+2025-09-10 20:09:43,254:INFO:Defining folds
+2025-09-10 20:09:43,254:INFO:Declaring metric variables
+2025-09-10 20:09:43,265:INFO:Importing untrained model
+2025-09-10 20:09:43,265:INFO:Declaring custom model
+2025-09-10 20:09:43,272:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 20:09:43,305:INFO:Starting cross validation
+2025-09-10 20:09:43,308:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 20:09:45,076:INFO:Calculating mean and std
+2025-09-10 20:09:45,076:INFO:Creating metrics dataframe
+2025-09-10 20:09:45,093:INFO:Finalizing model
+2025-09-10 20:09:45,751:INFO:Uploading results into container
+2025-09-10 20:09:45,756:INFO:Uploading model into container now
+2025-09-10 20:09:45,760:INFO:_master_model_container: 26
+2025-09-10 20:09:45,763:INFO:_display_container: 7
+2025-09-10 20:09:45,767:INFO:ExtraTreesRegressor(bootstrap=True, max_depth=9, min_impurity_decrease=0.1,
+                    min_samples_leaf=4, min_samples_split=7, n_jobs=-1,
+                    random_state=123)
+2025-09-10 20:09:45,768:INFO:create_model() successfully completed......................................
+2025-09-10 20:09:46,207:INFO:SubProcess create_model() end ==================================
+2025-09-10 20:09:46,207:INFO:choose_better activated
+2025-09-10 20:09:46,220:INFO:SubProcess create_model() called ==================================
+2025-09-10 20:09:46,220:INFO:Initializing create_model()
+2025-09-10 20:09:46,220:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2025-09-10 20:09:46,220:INFO:Checking exceptions
+2025-09-10 20:09:46,229:INFO:Importing libraries
+2025-09-10 20:09:46,229:INFO:Copying training dataset
+2025-09-10 20:09:46,249:INFO:Defining folds
+2025-09-10 20:09:46,249:INFO:Declaring metric variables
+2025-09-10 20:09:46,252:INFO:Importing untrained model
+2025-09-10 20:09:46,252:INFO:Declaring custom model
+2025-09-10 20:09:46,255:INFO:Extra Trees Regressor Imported successfully
+2025-09-10 20:09:46,255:INFO:Starting cross validation
+2025-09-10 20:09:46,260:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2025-09-10 20:09:48,424:INFO:Calculating mean and std
+2025-09-10 20:09:48,426:INFO:Creating metrics dataframe
+2025-09-10 20:09:48,432:INFO:Finalizing model
+2025-09-10 20:09:48,872:INFO:Uploading results into container
+2025-09-10 20:09:48,872:INFO:Uploading model into container now
+2025-09-10 20:09:48,872:INFO:_master_model_container: 27
+2025-09-10 20:09:48,872:INFO:_display_container: 8
+2025-09-10 20:09:48,881:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 20:09:48,881:INFO:create_model() successfully completed......................................
+2025-09-10 20:09:49,262:INFO:SubProcess create_model() end ==================================
+2025-09-10 20:09:49,262:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123) result for R2 is 0.944
+2025-09-10 20:09:49,262:INFO:ExtraTreesRegressor(bootstrap=True, max_depth=9, min_impurity_decrease=0.1,
+                    min_samples_leaf=4, min_samples_split=7, n_jobs=-1,
+                    random_state=123) result for R2 is 0.7217
+2025-09-10 20:09:49,262:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123) is best model
+2025-09-10 20:09:49,262:INFO:choose_better completed
+2025-09-10 20:09:49,262:INFO:Original model was better than the tuned model, hence it will be returned. NOTE: The display metrics are for the tuned model (not the original one).
+2025-09-10 20:09:49,298:INFO:_master_model_container: 27
+2025-09-10 20:09:49,298:INFO:_display_container: 7
+2025-09-10 20:09:49,300:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2025-09-10 20:09:49,300:INFO:tune_model() successfully completed......................................
+2025-09-10 20:09:56,151:INFO:Initializing evaluate_model()
+2025-09-10 20:09:56,151:INFO:evaluate_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), fold=None, fit_kwargs=None, plot_kwargs=None, feature_name=None, groups=None)
+2025-09-10 20:09:56,201:INFO:Initializing plot_model()
+2025-09-10 20:09:56,201:INFO:plot_model(plot=pipeline, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 20:09:56,201:INFO:Checking exceptions
+2025-09-10 20:09:56,279:INFO:Preloading libraries
+2025-09-10 20:09:56,381:INFO:Copying training dataset
+2025-09-10 20:09:56,381:INFO:Plot type: pipeline
+2025-09-10 20:09:56,884:INFO:Visual Rendered Successfully
+2025-09-10 20:09:57,276:INFO:plot_model() successfully completed......................................
+2025-09-10 20:10:37,005:INFO:Initializing plot_model()
+2025-09-10 20:10:37,006:INFO:plot_model(plot=parameter, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 20:10:37,007:INFO:Checking exceptions
+2025-09-10 20:10:37,083:INFO:Preloading libraries
+2025-09-10 20:10:37,108:INFO:Copying training dataset
+2025-09-10 20:10:37,108:INFO:Plot type: parameter
+2025-09-10 20:10:37,117:INFO:Visual Rendered Successfully
+2025-09-10 20:10:37,663:INFO:plot_model() successfully completed......................................
+2025-09-10 20:10:37,744:INFO:Initializing plot_model()
+2025-09-10 20:10:37,746:INFO:plot_model(plot=residuals, fold=KFold(n_splits=10, random_state=None, shuffle=False), verbose=False, display=None, display_format=None, estimator=ExtraTreesRegressor(n_jobs=-1, random_state=123), feature_name=None, fit_kwargs={}, groups=None, label=False, plot_kwargs=None, save=False, scale=1, self=<pycaret.regression.oop.RegressionExperiment object at 0x00000209035095A0>, system=True)
+2025-09-10 20:10:37,746:INFO:Checking exceptions
+2025-09-10 20:10:37,873:INFO:Preloading libraries
+2025-09-10 20:10:37,939:INFO:Copying training dataset
+2025-09-10 20:10:37,939:INFO:Plot type: residuals
+2025-09-10 20:10:38,373:INFO:Fitting Model
+2025-09-10 20:10:38,373:WARNING:c:\Users\guzag\OneDrive\Documentos\PROJETO_MATEMATICA_ADS\env\lib\site-packages\sklearn\base.py:493: UserWarning:
+
+X does not have valid feature names, but ExtraTreesRegressor was fitted with feature names
+
+
+2025-09-10 20:10:38,595:INFO:Scoring test/hold-out set
+2025-09-10 20:10:39,839:INFO:Visual Rendered Successfully
+2025-09-10 20:10:40,255:INFO:plot_model() successfully completed......................................
+2025-09-10 20:11:10,540:INFO:Initializing save_model()
+2025-09-10 20:11:10,540:INFO:save_model(model=ExtraTreesRegressor(n_jobs=-1, random_state=123), model_name=modelo_et_final, prep_pipe_=Pipeline(memory=FastMemory(location=C:\Users\guzag\AppData\Local\Temp\joblib),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep'...
+                                             'px_height', 'px_width', 'ram',
+                                             'sc_h', 'sc_w', 'talk_time',
+                                             'three_g', 'touch_screen',
+                                             'wifi'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize',
+                 TransformerWrapper(transformer=StandardScaler()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2025-09-10 20:11:10,540:INFO:Adding model into prep_pipe
+2025-09-10 20:11:10,687:INFO:modelo_et_final.pkl saved in current working directory
+2025-09-10 20:11:10,719:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))])
+2025-09-10 20:11:10,719:INFO:save_model() successfully completed......................................
+2025-09-10 20:38:31,634:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 20:38:31,634:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 20:38:31,634:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 20:38:31,634:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-10 20:38:32,259:INFO:Initializing load_model()
+2025-09-10 20:38:32,259:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:28:01,291:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:28:01,291:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:28:01,291:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:28:01,292:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:28:01,662:INFO:Initializing load_model()
+2025-09-16 15:28:01,663:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:14,773:INFO:Initializing load_model()
+2025-09-16 15:30:14,775:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,029:INFO:Initializing load_model()
+2025-09-16 15:30:15,030:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,105:INFO:Initializing load_model()
+2025-09-16 15:30:15,106:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,328:INFO:Initializing load_model()
+2025-09-16 15:30:15,330:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,405:INFO:Initializing load_model()
+2025-09-16 15:30:15,405:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,627:INFO:Initializing load_model()
+2025-09-16 15:30:15,629:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,849:INFO:Initializing load_model()
+2025-09-16 15:30:15,850:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:15,908:INFO:Initializing load_model()
+2025-09-16 15:30:15,909:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:16,153:INFO:Initializing load_model()
+2025-09-16 15:30:16,155:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:16,206:INFO:Initializing load_model()
+2025-09-16 15:30:16,207:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:16,477:INFO:Initializing load_model()
+2025-09-16 15:30:16,478:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:28,045:INFO:Initializing load_model()
+2025-09-16 15:30:28,046:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:30,104:INFO:Initializing load_model()
+2025-09-16 15:30:30,105:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:32,935:INFO:Initializing load_model()
+2025-09-16 15:30:32,936:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:33,256:INFO:Initializing load_model()
+2025-09-16 15:30:33,257:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:33,489:INFO:Initializing load_model()
+2025-09-16 15:30:33,490:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:33,738:INFO:Initializing load_model()
+2025-09-16 15:30:33,738:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:33,787:INFO:Initializing load_model()
+2025-09-16 15:30:33,790:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:34,223:INFO:Initializing load_model()
+2025-09-16 15:30:34,224:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:34,469:INFO:Initializing load_model()
+2025-09-16 15:30:34,469:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:34,547:INFO:Initializing load_model()
+2025-09-16 15:30:34,549:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:34,726:INFO:Initializing load_model()
+2025-09-16 15:30:34,727:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:34,912:INFO:Initializing load_model()
+2025-09-16 15:30:34,912:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,146:INFO:Initializing load_model()
+2025-09-16 15:30:35,147:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,211:INFO:Initializing load_model()
+2025-09-16 15:30:35,211:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,365:INFO:Initializing load_model()
+2025-09-16 15:30:35,365:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,530:INFO:Initializing load_model()
+2025-09-16 15:30:35,531:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,696:INFO:Initializing load_model()
+2025-09-16 15:30:35,696:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:35,963:INFO:Initializing load_model()
+2025-09-16 15:30:35,966:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:40,616:INFO:Initializing load_model()
+2025-09-16 15:30:40,617:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:42,989:INFO:Initializing load_model()
+2025-09-16 15:30:42,990:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:47,980:INFO:Initializing load_model()
+2025-09-16 15:30:47,981:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:49,855:INFO:Initializing load_model()
+2025-09-16 15:30:49,856:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:30:56,479:INFO:Initializing load_model()
+2025-09-16 15:30:56,479:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:01,462:INFO:Initializing load_model()
+2025-09-16 15:31:01,462:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:06,228:INFO:Initializing load_model()
+2025-09-16 15:31:06,228:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:11,315:INFO:Initializing load_model()
+2025-09-16 15:31:11,315:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:15,423:INFO:Initializing load_model()
+2025-09-16 15:31:15,424:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:39,145:INFO:Initializing load_model()
+2025-09-16 15:31:39,146:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:44,365:INFO:Initializing load_model()
+2025-09-16 15:31:44,365:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:45,919:INFO:Initializing load_model()
+2025-09-16 15:31:45,920:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:47,292:INFO:Initializing load_model()
+2025-09-16 15:31:47,293:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:54,882:INFO:Initializing load_model()
+2025-09-16 15:31:54,882:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:55,031:INFO:Initializing predict_model()
+2025-09-16 15:31:55,032:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000018DE078ED70>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DE03B6680>)
+2025-09-16 15:31:55,032:INFO:Checking exceptions
+2025-09-16 15:31:55,032:INFO:Preloading libraries
+2025-09-16 15:31:55,038:INFO:Set up data.
+2025-09-16 15:31:55,049:INFO:Set up index.
+2025-09-16 15:31:58,922:INFO:Initializing load_model()
+2025-09-16 15:31:59,031:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:59,034:INFO:Initializing load_model()
+2025-09-16 15:31:59,035:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:59,162:INFO:Initializing load_model()
+2025-09-16 15:31:59,162:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:59,168:INFO:Initializing load_model()
+2025-09-16 15:31:59,169:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:59,292:INFO:Initializing load_model()
+2025-09-16 15:31:59,409:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:31:59,416:INFO:Initializing load_model()
+2025-09-16 15:31:59,417:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:32:00,791:INFO:Initializing predict_model()
+2025-09-16 15:32:00,792:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000018DE28BEE90>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000018DE03B4790>)
+2025-09-16 15:32:00,792:INFO:Checking exceptions
+2025-09-16 15:32:00,792:INFO:Preloading libraries
+2025-09-16 15:32:00,793:INFO:Set up data.
+2025-09-16 15:32:00,804:INFO:Set up index.
+2025-09-16 15:35:08,708:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:35:08,709:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:35:08,709:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:35:08,709:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 15:35:09,037:INFO:Initializing load_model()
+2025-09-16 15:35:09,037:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:34,333:INFO:Initializing load_model()
+2025-09-16 15:35:34,334:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:38,358:INFO:Initializing load_model()
+2025-09-16 15:35:38,358:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:40,205:INFO:Initializing load_model()
+2025-09-16 15:35:40,205:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:42,265:INFO:Initializing load_model()
+2025-09-16 15:35:42,265:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:55,792:INFO:Initializing load_model()
+2025-09-16 15:35:55,793:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:35:59,327:INFO:Initializing load_model()
+2025-09-16 15:35:59,329:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:00,052:INFO:Initializing load_model()
+2025-09-16 15:36:00,053:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:01,470:INFO:Initializing load_model()
+2025-09-16 15:36:01,471:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:02,659:INFO:Initializing load_model()
+2025-09-16 15:36:02,661:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:04,132:INFO:Initializing load_model()
+2025-09-16 15:36:04,133:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:04,297:INFO:Initializing predict_model()
+2025-09-16 15:36:04,298:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000022F837FBF70>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000022F8D733520>)
+2025-09-16 15:36:04,298:INFO:Checking exceptions
+2025-09-16 15:36:04,299:INFO:Preloading libraries
+2025-09-16 15:36:04,300:INFO:Set up data.
+2025-09-16 15:36:04,316:INFO:Set up index.
+2025-09-16 15:36:26,653:INFO:Initializing load_model()
+2025-09-16 15:36:26,654:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:26,747:INFO:Initializing load_model()
+2025-09-16 15:36:26,747:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:27,043:INFO:Initializing predict_model()
+2025-09-16 15:36:27,043:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000022F8372B5E0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000022F8D6E2A70>)
+2025-09-16 15:36:27,043:INFO:Checking exceptions
+2025-09-16 15:36:27,043:INFO:Preloading libraries
+2025-09-16 15:36:27,044:INFO:Set up data.
+2025-09-16 15:36:27,056:INFO:Set up index.
+2025-09-16 15:36:30,709:INFO:Initializing load_model()
+2025-09-16 15:36:30,709:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:30,833:INFO:Initializing predict_model()
+2025-09-16 15:36:30,833:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000022F837C27A0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000022F8796B1C0>)
+2025-09-16 15:36:30,834:INFO:Checking exceptions
+2025-09-16 15:36:30,834:INFO:Preloading libraries
+2025-09-16 15:36:30,834:INFO:Set up data.
+2025-09-16 15:36:30,842:INFO:Set up index.
+2025-09-16 15:36:39,919:INFO:Initializing load_model()
+2025-09-16 15:36:39,919:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:41,615:INFO:Initializing load_model()
+2025-09-16 15:36:41,616:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 15:36:41,756:INFO:Initializing predict_model()
+2025-09-16 15:36:41,757:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000022F8D9B9E40>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000022F83753B50>)
+2025-09-16 15:36:41,757:INFO:Checking exceptions
+2025-09-16 15:36:41,757:INFO:Preloading libraries
+2025-09-16 15:36:41,757:INFO:Set up data.
+2025-09-16 15:36:41,766:INFO:Set up index.
+2025-09-16 18:41:29,729:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 18:41:29,729:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 18:41:29,729:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 18:41:29,729:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 18:41:30,449:INFO:Initializing load_model()
+2025-09-16 18:41:30,465:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:36,477:INFO:Initializing load_model()
+2025-09-16 18:44:36,478:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:41,372:INFO:Initializing load_model()
+2025-09-16 18:44:41,376:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:44,096:INFO:Initializing load_model()
+2025-09-16 18:44:44,096:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:44,548:INFO:Initializing load_model()
+2025-09-16 18:44:44,548:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:44,557:INFO:Initializing load_model()
+2025-09-16 18:44:44,557:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:44,670:INFO:Initializing load_model()
+2025-09-16 18:44:44,670:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:45,661:INFO:Initializing load_model()
+2025-09-16 18:44:45,661:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,041:INFO:Initializing load_model()
+2025-09-16 18:44:46,284:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,284:INFO:Initializing load_model()
+2025-09-16 18:44:46,300:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,358:INFO:Initializing load_model()
+2025-09-16 18:44:46,362:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,498:INFO:Initializing load_model()
+2025-09-16 18:44:46,498:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,886:INFO:Initializing load_model()
+2025-09-16 18:44:46,892:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,894:INFO:Initializing load_model()
+2025-09-16 18:44:46,894:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:46,936:INFO:Initializing load_model()
+2025-09-16 18:44:46,936:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,092:INFO:Initializing load_model()
+2025-09-16 18:44:47,092:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,449:INFO:Initializing load_model()
+2025-09-16 18:44:47,457:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,773:INFO:Initializing load_model()
+2025-09-16 18:44:47,779:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,782:INFO:Initializing load_model()
+2025-09-16 18:44:47,783:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,820:INFO:Initializing load_model()
+2025-09-16 18:44:47,825:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:47,939:INFO:Initializing load_model()
+2025-09-16 18:44:47,947:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:51,952:INFO:Initializing load_model()
+2025-09-16 18:44:51,952:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:52,965:INFO:Initializing load_model()
+2025-09-16 18:44:52,965:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:55,204:INFO:Initializing load_model()
+2025-09-16 18:44:55,204:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:44:58,367:INFO:Initializing load_model()
+2025-09-16 18:44:58,367:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:02,762:INFO:Initializing load_model()
+2025-09-16 18:45:02,762:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:14,475:INFO:Initializing load_model()
+2025-09-16 18:45:14,476:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:24,675:INFO:Initializing load_model()
+2025-09-16 18:45:24,682:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:26,186:INFO:Initializing load_model()
+2025-09-16 18:45:26,190:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:28,144:INFO:Initializing load_model()
+2025-09-16 18:45:28,148:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:30,422:INFO:Initializing load_model()
+2025-09-16 18:45:30,422:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:45,662:INFO:Initializing load_model()
+2025-09-16 18:45:45,662:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:45:45,933:INFO:Initializing predict_model()
+2025-09-16 18:45:45,933:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000025E473275E0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000025E46FA7880>)
+2025-09-16 18:45:45,933:INFO:Checking exceptions
+2025-09-16 18:45:45,933:INFO:Preloading libraries
+2025-09-16 18:45:45,935:INFO:Set up data.
+2025-09-16 18:45:45,949:INFO:Set up index.
+2025-09-16 18:46:02,224:INFO:Initializing load_model()
+2025-09-16 18:46:02,224:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:46:04,296:INFO:Initializing load_model()
+2025-09-16 18:46:04,296:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:46:04,561:INFO:Initializing predict_model()
+2025-09-16 18:46:04,561:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000025E473270D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000025E46F5E560>)
+2025-09-16 18:46:04,561:INFO:Checking exceptions
+2025-09-16 18:46:04,561:INFO:Preloading libraries
+2025-09-16 18:46:04,568:INFO:Set up data.
+2025-09-16 18:46:04,584:INFO:Set up index.
+2025-09-16 18:46:12,191:INFO:Initializing load_model()
+2025-09-16 18:46:12,191:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:46:36,420:INFO:Initializing load_model()
+2025-09-16 18:46:36,422:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:46:44,829:INFO:Initializing load_model()
+2025-09-16 18:46:44,829:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:46:45,038:INFO:Initializing predict_model()
+2025-09-16 18:46:45,038:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000025E473CDAE0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000025E46F5E5F0>)
+2025-09-16 18:46:45,038:INFO:Checking exceptions
+2025-09-16 18:46:45,038:INFO:Preloading libraries
+2025-09-16 18:46:45,038:INFO:Set up data.
+2025-09-16 18:46:45,054:INFO:Set up index.
+2025-09-16 18:47:00,018:INFO:Initializing load_model()
+2025-09-16 18:47:00,020:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:47:04,477:INFO:Initializing load_model()
+2025-09-16 18:47:04,481:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 18:47:04,721:INFO:Initializing predict_model()
+2025-09-16 18:47:04,721:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000025E45B0AEF0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000025E46F5EC20>)
+2025-09-16 18:47:04,721:INFO:Checking exceptions
+2025-09-16 18:47:04,721:INFO:Preloading libraries
+2025-09-16 18:47:04,726:INFO:Set up data.
+2025-09-16 18:47:04,737:INFO:Set up index.
+2025-09-16 21:20:49,447:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 21:20:49,447:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 21:20:49,447:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 21:20:49,451:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2025-09-16 21:20:50,015:INFO:Initializing load_model()
+2025-09-16 21:20:50,017:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:21:43,783:INFO:Initializing load_model()
+2025-09-16 21:21:43,783:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:00,127:INFO:Initializing load_model()
+2025-09-16 21:22:00,129:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:11,333:INFO:Initializing load_model()
+2025-09-16 21:22:11,333:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:16,898:INFO:Initializing load_model()
+2025-09-16 21:22:16,898:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:17,208:INFO:Initializing predict_model()
+2025-09-16 21:22:17,208:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021385AA6740>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385727880>)
+2025-09-16 21:22:17,208:INFO:Checking exceptions
+2025-09-16 21:22:17,208:INFO:Preloading libraries
+2025-09-16 21:22:17,208:INFO:Set up data.
+2025-09-16 21:22:17,235:INFO:Set up index.
+2025-09-16 21:22:26,939:INFO:Initializing load_model()
+2025-09-16 21:22:26,941:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:29,044:INFO:Initializing load_model()
+2025-09-16 21:22:29,044:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:32,258:INFO:Initializing load_model()
+2025-09-16 21:22:32,258:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:33,425:INFO:Initializing load_model()
+2025-09-16 21:22:33,427:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:22:33,621:INFO:Initializing predict_model()
+2025-09-16 21:22:33,621:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000002138420BBE0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x00000213856D65F0>)
+2025-09-16 21:22:33,621:INFO:Checking exceptions
+2025-09-16 21:22:33,621:INFO:Preloading libraries
+2025-09-16 21:22:33,621:INFO:Set up data.
+2025-09-16 21:22:33,638:INFO:Set up index.
+2025-09-16 21:23:01,702:INFO:Initializing load_model()
+2025-09-16 21:23:01,702:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:23:02,137:INFO:Initializing load_model()
+2025-09-16 21:23:02,137:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:23:02,341:INFO:Initializing predict_model()
+2025-09-16 21:23:02,341:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021384177760>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x00000213856D6B90>)
+2025-09-16 21:23:02,341:INFO:Checking exceptions
+2025-09-16 21:23:02,341:INFO:Preloading libraries
+2025-09-16 21:23:02,341:INFO:Set up data.
+2025-09-16 21:23:02,357:INFO:Set up index.
+2025-09-16 21:56:54,925:INFO:Initializing load_model()
+2025-09-16 21:56:54,940:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:16,020:INFO:Initializing load_model()
+2025-09-16 21:57:16,022:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:16,904:INFO:Initializing load_model()
+2025-09-16 21:57:16,904:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:17,076:INFO:Initializing predict_model()
+2025-09-16 21:57:17,076:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021385AA47F0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0D510>)
+2025-09-16 21:57:17,076:INFO:Checking exceptions
+2025-09-16 21:57:17,076:INFO:Preloading libraries
+2025-09-16 21:57:17,093:INFO:Set up data.
+2025-09-16 21:57:17,109:INFO:Set up index.
+2025-09-16 21:57:26,830:INFO:Initializing load_model()
+2025-09-16 21:57:26,832:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:28,964:INFO:Initializing load_model()
+2025-09-16 21:57:28,964:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:29,128:INFO:Initializing predict_model()
+2025-09-16 21:57:29,128:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021385AA6680>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0D1B0>)
+2025-09-16 21:57:29,128:INFO:Checking exceptions
+2025-09-16 21:57:29,128:INFO:Preloading libraries
+2025-09-16 21:57:29,128:INFO:Set up data.
+2025-09-16 21:57:29,145:INFO:Set up index.
+2025-09-16 21:57:34,904:INFO:Initializing load_model()
+2025-09-16 21:57:34,904:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:39,253:INFO:Initializing load_model()
+2025-09-16 21:57:39,256:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:40,943:INFO:Initializing load_model()
+2025-09-16 21:57:40,943:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:41,138:INFO:Initializing predict_model()
+2025-09-16 21:57:41,147:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021385A9E7D0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0C670>)
+2025-09-16 21:57:41,147:INFO:Checking exceptions
+2025-09-16 21:57:41,147:INFO:Preloading libraries
+2025-09-16 21:57:41,147:INFO:Set up data.
+2025-09-16 21:57:41,163:INFO:Set up index.
+2025-09-16 21:57:48,511:INFO:Initializing load_model()
+2025-09-16 21:57:48,520:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:49,985:INFO:Initializing load_model()
+2025-09-16 21:57:49,985:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:50,224:INFO:Initializing predict_model()
+2025-09-16 21:57:50,224:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x00000213835FA590>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0CB80>)
+2025-09-16 21:57:50,224:INFO:Checking exceptions
+2025-09-16 21:57:50,233:INFO:Preloading libraries
+2025-09-16 21:57:50,235:INFO:Set up data.
+2025-09-16 21:57:50,256:INFO:Set up index.
+2025-09-16 21:57:57,917:INFO:Initializing load_model()
+2025-09-16 21:57:57,923:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:59,225:INFO:Initializing load_model()
+2025-09-16 21:57:59,225:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:57:59,488:INFO:Initializing predict_model()
+2025-09-16 21:57:59,488:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x0000021385A7A830>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0CA60>)
+2025-09-16 21:57:59,488:INFO:Checking exceptions
+2025-09-16 21:57:59,488:INFO:Preloading libraries
+2025-09-16 21:57:59,488:INFO:Set up data.
+2025-09-16 21:57:59,517:INFO:Set up index.
+2025-09-16 21:58:06,118:INFO:Initializing load_model()
+2025-09-16 21:58:06,120:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:58:07,106:INFO:Initializing load_model()
+2025-09-16 21:58:07,106:INFO:load_model(model_name=modelo_et_final, platform=None, authentication=None, verbose=True)
+2025-09-16 21:58:07,282:INFO:Initializing predict_model()
+2025-09-16 21:58:07,282:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x000002138423A9B0>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('target_transformation',
+                 TransformerWrapperWithInverse(transformer=TargetTransformer(estimator=PowerTransformer(standardize=False)))),
+                ('numerical_imputer',
+                 TransformerWrapper(include=['battery_power', 'blue',
+                                             'clock_speed', 'dual_sim', 'fc',
+                                             'four_g', 'int_memory', 'm_dep',
+                                             'mobile_wt', 'n_cores', 'pc',
+                                             'px_height',...
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=[],
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('transformation',
+                 TransformerWrapper(transformer=PowerTransformer(standardize=False))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('trained_model',
+                 ExtraTreesRegressor(n_jobs=-1, random_state=123))]), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x0000021385A0C550>)
+2025-09-16 21:58:07,282:INFO:Checking exceptions
+2025-09-16 21:58:07,282:INFO:Preloading libraries
+2025-09-16 21:58:07,282:INFO:Set up data.
+2025-09-16 21:58:07,305:INFO:Set up index.
